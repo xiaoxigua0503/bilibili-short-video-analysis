@@ -1,0 +1,4356 @@
+{
+  "BV1184y1y7Bf": {
+    "title": "机智的0711，大乱斗还能偷家？",
+    "input_fingerprint": "6d714d49a066447f153cd3e84ad670aee94a8abcb868a9876e069b2d80273ad6",
+    "game": "英雄联盟",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV11c426GEgq": {
+    "title": "报...报告长官，请求断更",
+    "input_fingerprint": "526e116298e432aaa300e4e9c627495955ae0a5f64cf7e4d45f13ab0fea08660",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "标题请求断更，标签均为生活记录和情感，无具体游戏内容。"
+  },
+  "BV11e411f71H": {
+    "title": "原神外挂：我的世界来了一位真神雷电将军！",
+    "input_fingerprint": "cd2e30747e0ef206d5bdd9dc7261a91a3874a862a63ac61162cb584d04072c34",
+    "game": "原神",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, campaign_tag, creator_name, creator_strict_history, tag, title。"
+  },
+  "BV11nt3eKErr": {
+    "title": "Bug|切屏出现 万物皆可真连 帧数无间",
+    "input_fingerprint": "3c2ff1398e663d85ce1783250354386bf50e3e31e7a34a76c7b23e2f833a535f",
+    "game": "永劫无间",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV11q4y1F7TT": {
+    "title": "比Steam的远程同乐顺畅一百倍！蜥蜴君教你如何远程一起玩本地多人游戏",
+    "input_fingerprint": "44ad293333c7ef5aa1c98e34163bbc25d90176913a2aea20c3fa25e41e27c0d8",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "标题与描述明确是Parsec远程联机工具教程，非某一款游戏。"
+  },
+  "BV1224y1T783": {
+    "title": "佩拉和杰帕德的画工对比",
+    "input_fingerprint": "ec3cdbf01aeefc5282752903353157e1a865c87371966acaee034b61440abdf6",
+    "game": "崩坏星穹铁道",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1294y1r7AW": {
+    "title": "【生死决斗】阿尔法VS季风",
+    "input_fingerprint": "479c0b31352defc29fda86d816bb0f5f0ba5b808f0828f451529cd806773282a",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "标题阿尔法对季风，标签并列战双与合金装备，属于跨游戏角色比较。"
+  },
+  "BV12D4y1N71Z": {
+    "title": "100个胡桃共享号自取",
+    "input_fingerprint": "b834b5401f91bb36b1bfd86c752b315e3b6842e244e7caf3144b7c0d2f114ef6",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history, description。"
+  },
+  "BV12FZmYhEjc": {
+    "title": "曼波你可以一直用这个声音跟我讲话吗",
+    "input_fingerprint": "225bdf54954576b66ef5fedfb42abc9e7d10b6df3faebf3611bcbf66fb1646c8",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV12HVK6bEA9": {
+    "title": "榴弹出场破防登场",
+    "input_fingerprint": "89de5da38950005927c9d9dae07546bbc4428e8f25be2d097d71e7ae44f9277f",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV12KKwzUECK": {
+    "title": "帅斩",
+    "input_fingerprint": "783b423c7c0a20a3da3ea65fc9d3c69ddc75b0cdee78fe1f69708ff611b81e93",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV12M411M7rQ": {
+    "title": "印度战神哥实力到底如何",
+    "input_fingerprint": "77cf0af61e0bf9ac1a53e7200013641a17f96d1bb4153477d9ac0bdae2e0f14e",
+    "game": "绝地求生",
+    "confidence": "low",
+    "reason": "标题印度战神，标签吃鸡、FPS；按吃鸡系列近似归类，缺少具体客户端证据。"
+  },
+  "BV12NWXzAEFp": {
+    "title": "手枪局赢了起手枪？",
+    "input_fingerprint": "3f94222cfda3332f55dd275720ea050fdf842396a1ebf8e20852b00ac82ef940",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV12T411Z74Z": {
+    "title": "新系列招人",
+    "input_fingerprint": "ea217308eb27c52b2ba26fea0ddba5a6704035c5b485ed78ed3da0ee17b8f4c2",
+    "game": "泰拉瑞亚",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV12V4y1X7pP": {
+    "title": "抽卡欧皇？十连三金算不算？",
+    "input_fingerprint": "612b6c4cbe4f0d82dcb84d773c3f7d51d1ce2b709092e6a245b707ea81d209a3",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV12Z42127N2": {
+    "title": "原神代肝代练4.4沉玉谷最新价格表，接原神官b国际服米服，也接崩坏星穹铁道代肝代练，新年持续接单中，需要详谈",
+    "input_fingerprint": "342c7130010a6e80a0d8ac39311d052749ffd358a49b56a085cd088cd287ed6f",
+    "game": "原神",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, campaign_tag, creator_profile, creator_strict_history, tag, title。"
+  },
+  "BV12pKHzBEcT": {
+    "title": "【狙击Style】",
+    "input_fingerprint": "9298c18a8f37b70db9db8a4d454575ce88c9ec7d2d10ab8f55ef6e84369a9610",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV12u4y1D7qm": {
+    "title": "【生死决斗】慈悲者VS末世星史莱姆",
+    "input_fingerprint": "c771f263c601735f3e76cd02f07820fa3277785aa97a5761e9ba6510e9deb01c",
+    "game": "战双帕弥什",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：tag。"
+  },
+  "BV137dUBhEiG": {
+    "title": "当你不小心进入了黑乌龟...",
+    "input_fingerprint": "d52a063c564a336c69a4647f0061676aa5078846834184ebf65e9432ca5d6356",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV13B4y1D7c8": {
+    "title": "泰拉瑞亚手游国服1.4.3更新！拉饥联动正式上线！",
+    "input_fingerprint": "ab8b9eb321d85079335857939ba4d9902a7dd00e5512d74c440c6953c1bc19f4",
+    "game": "泰拉瑞亚",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_strict_history, description, tag, title。"
+  },
+  "BV13K1HBZEAF": {
+    "title": "NRG Ethan冠军赛残局偷看法爷鼠标 引发热议",
+    "input_fingerprint": "63e2cb6e8dc81d3b2042d4e26449fbe6acb9233712caf0b80e31f988d912f060",
+    "game": "无畏契约",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV13N4y1f7wF": {
+    "title": "新版本的枪太好压了",
+    "input_fingerprint": "252c3f7b33f97b9d820dc239a777e67fc6891a70cedcb8d30bdd855735acad9f",
+    "game": "暗区突围",
+    "confidence": "medium",
+    "reason": "本视频标签明确为暗区锦鲤和锦鲤俱乐部；当前频道名三角洲不覆盖视频自身线索。"
+  },
+  "BV13cTkzMECF": {
+    "title": "谁是战犯？Falcons四烟假打战术被LVG轻松化解。",
+    "input_fingerprint": "1f2ec4968b7d5a14a95f992c5a2968cee0c8e1317cdf95203bbc64f0d69d3695",
+    "game": "CS2",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV13qDxBDEz1": {
+    "title": "IG随缘风专业直播授课 对标名师家教2026.04.09",
+    "input_fingerprint": "850af524ed8c25bb6522ae61d87d6ff6d2e8918bbdaad7e37b69cf046974d8ba",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV13rVp6DEnG": {
+    "title": "600分选手的电脑只有19帧，去趟网吧都算炸鱼了。",
+    "input_fingerprint": "361e95272b5309552655bc588546f0d5bd634344e9a08db9cdf2b73f0aa4a58e",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV13s4y1M7PT": {
+    "title": "【经验分享】初学者如何选择第一个游戏引擎",
+    "input_fingerprint": "d3674227bc829c4c42f1feea4c962cea713c465680a73bf6b599d7dd7c40169e",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "明确介绍初学者选择游戏引擎。"
+  },
+  "BV13w4deNEU1": {
+    "title": "无限云游戏",
+    "input_fingerprint": "1bf9961ba79ffdd540b5073380691a230f57f4b94786f689d901ff4cc1ce29fe",
+    "game": "游戏行业与工具",
+    "confidence": "medium",
+    "reason": "标题无限云游戏，是云游戏平台内容，未指向频道名中的黑神话。"
+  },
+  "BV13y8CzTEbi": {
+    "title": "黑猴、明末为什么没地图？",
+    "input_fingerprint": "b9a1c1058f0da74a0741b963c0221463fecb95ce079fc71c00c7438a345e389c",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "同时讨论黑神话与明末的地图设计。"
+  },
+  "BV147L86TEFt": {
+    "title": "职业选手教你怎么提高对枪胜率...",
+    "input_fingerprint": "85ad6471172e427423d2a3324e721783040d6cc07ddc97ad1dfaee786cd9d7ee",
+    "game": "APEX",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV14A4m1L7YF": {
+    "title": "给这支乐队取个名字 🦐",
+    "input_fingerprint": "d1e713c2f8831af348876f1d6f8363f49365f09f12d1d444232d29b97a61ee17",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "音乐、手工和虾乐队的搞笑视频；不能凭CS2频道名确定游戏。"
+  },
+  "BV14K421v7Ys": {
+    "title": "屏障生存？？？抓住宝可梦就能扩大屏障！！！！",
+    "input_fingerprint": "95264b44e5f73ea0ecfbad7329eb72f309c84b1bda2b0e06f71666c2d0a8c874",
+    "game": "我的世界",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, creator_tag, tag。"
+  },
+  "BV14Zf8YQEGu": {
+    "title": "架枪困难防守心虚？一条视频解决架枪难题！",
+    "input_fingerprint": "923460bc92f54f589a87b8db4a0e96b0187e1b0d6e3cf505d2a0c6ee85d4a674",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV14h411N7Eu": {
+    "title": "杭州探索，菡萏芙蕖灯40个，全程领跑省时省力版，喜欢自己找的可以看清晰点位图，不喜欢自己找到可以跟着视频找",
+    "input_fingerprint": "018f0d6867c378efe74a06b608c918d78deb0e374ce1047a8f39fd8d1c5b5b17",
+    "game": "逆水寒",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, campaign_tag, creator_strict_history。"
+  },
+  "BV14kLczqEr7": {
+    "title": "【Panda Life】圣枪模仿两位韩国队友",
+    "input_fingerprint": "3dc19d970563034c73be9e76b891dc65ef36609cf4f551f896bd37a8c2a8cc05",
+    "game": "英雄联盟",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history。"
+  },
+  "BV14uRGYoEzx": {
+    "title": "百元价格卷出千元配置！迈从V9PRO！又一款高性价比的FPS利器！",
+    "input_fingerprint": "587664e4a859d629e665626e5b9655792993abb3e9b2ed5ae96ff2809ce93093",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "标题明确为迈从V9PRO耳机评测，标签APEX与三角洲是使用场景。"
+  },
+  "BV153DfBmEMf": {
+    "title": "洛克王国世界代肝价格表洛克王国代肝代练接地图探索精灵图鉴异色托管养成欢迎各位老板下单同行摆摊点赞即可",
+    "input_fingerprint": "14ecac43439e819040a041e21fe3dcac7776d98ae8fddc65d3b40ded5a522ba0",
+    "game": "洛克王国世界",
+    "confidence": "high",
+    "reason": "标题开头明确洛克王国世界代肝，其他洛克标签按系列词处理。"
+  },
+  "BV15C8R64Evx": {
+    "title": "来教不会打毛里克的人怎么打毛里克会打的别看（怕被说菜）",
+    "input_fingerprint": "8e9b52faa2a645a21774f871e2b28a90a0441cc235d6b010e53277c1791974ea",
+    "game": "空洞骑士",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV15E411874D": {
+    "title": "【剧情27-3】【剧情27-4】后宫秘史|后宫宛如传|爱江山更爱美人|我在大清玩暖暖|陈婉君",
+    "input_fingerprint": "4ef9e6706a6c8a7cf4ed41c0d52901ecd60066af95b7252a83ebbb87f9f7cf28",
+    "game": "爱江山更爱美人",
+    "confidence": "medium",
+    "reason": "同账号其他视频描述说明后宫秘史、后宫宛如传等为同一游戏不同名称，统一到爱江山更爱美人。"
+  },
+  "BV15RAKe3EUT": {
+    "title": "爱呕谁和腿毛们尽情骂🤣👉😡😡😡",
+    "input_fingerprint": "a392d46c720aea48182b4990c6802263362560e4f7b0ca2d4aaf76e0739fa547",
+    "game": "非游戏内容",
+    "confidence": "medium",
+    "reason": "标题为对网友的争执吐槽，无游戏标签，不能据频道名推定泰拉瑞亚。"
+  },
+  "BV15gdSY1E9X": {
+    "title": "【鬼灭新版本】大氪终于出村儿，赶上新UR，直接拉满",
+    "input_fingerprint": "01a748b393395f8c483dd9734aa68361f360905ec7b155f1e8b786a486f7a2bb",
+    "game": "鬼灭之刃（卡牌手游）",
+    "confidence": "low",
+    "reason": "标题鬼灭新版本、UR和卡牌标签支持鬼灭卡牌手游；资料未提供具体发行版本。"
+  },
+  "BV15j411r7fE": {
+    "title": "桑博：大家猜猜我盒子里装的什么",
+    "input_fingerprint": "fd642c0ab7c5f834fd8e7279bd67892c59807181c8aec4abc6a6f813906663e3",
+    "game": "崩坏星穹铁道",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV15nZYBcESE": {
+    "title": "混月计和pfg的人来点开这个视频",
+    "input_fingerprint": "623bf2548c26b46bb3de3fa4a025b9120487b44217036539b0f9ef190ccbca9d",
+    "game": "多游戏综合",
+    "confidence": "medium",
+    "reason": "月计、邵科长与Pibby/pfg并列，属于跨作品圈子的二创内容。"
+  },
+  "BV15w411J7ry": {
+    "title": "绝境之中仍存的一线生机，名为安天帝。",
+    "input_fingerprint": "acee592f0f66cc140d0cd509f07f5585e54fcfcdca69d328f3a9bb1677ae7e45",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV161Mm6xERi": {
+    "title": "吓哭了",
+    "input_fingerprint": "6fa2a48186161b29f2a5ce154c0a16c9dc3f8d22e02361678a9d5322531b0efe",
+    "game": "星露谷物语",
+    "confidence": "medium",
+    "reason": "封面是星露谷对话框和像素界面，频道名与严格历史也一致；恐怖惊悚为情绪标签。"
+  },
+  "BV165411Y7uZ": {
+    "title": "难言和小抠脚官宣，柔柔急了，动真情告白！",
+    "input_fingerprint": "f40c631a92e300d3178325a2a73dfc19a6a3661e2975a0d8d0a96971d4025a30",
+    "game": "和平精英",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, tag。"
+  },
+  "BV16G4y1F7Ne": {
+    "title": "像素风游戏秘宝 on Steam（已发售）",
+    "input_fingerprint": "7247084be6342aa4f19258e6b824e2d16bf25211a2d360279ab655d58123bcb7",
+    "game": "秘宝",
+    "confidence": "low",
+    "reason": "标题直接写像素风游戏秘宝on Steam，按标题名称近似归类，未确认英文副标题。"
+  },
+  "BV16M4y1b7gL": {
+    "title": "一张图教你看懂卡芙卡神秘化妆术",
+    "input_fingerprint": "df291e6b3ef021831ba434effdd19c187ddc4f77105c68df32c67423e7c1ca36",
+    "game": "崩坏星穹铁道",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV16UPLzzEPR": {
+    "title": "为什么渡渡鸟不能打？",
+    "input_fingerprint": "8dba0011bc81534a180633cfcbf430d9caffe9ec45b3e672f4c6801a53709f6a",
+    "game": "饥荒",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_profile, tag。"
+  },
+  "BV16VgC6UELa": {
+    "title": "这绿龙选手有力气",
+    "input_fingerprint": "fb9e052ac37a28bbba0d8370f612e146163a643f958997f216f1c2e05b719801",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV16guA6vEar": {
+    "title": "自制怪物猎人宝可梦游戏进度 彩鸟 雌火龙",
+    "input_fingerprint": "11f838833815d3b2c173973846186b5fbbc14c247b6393d12e5605b131a7752e",
+    "game": "怪物猎人",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history, tag, title。"
+  },
+  "BV16h4y197jq": {
+    "title": "数字方块逐渐不可思议，电视台激斗",
+    "input_fingerprint": "d292bc575bdf1286857b15e04cb43faef0ffc90431b796bdae648b86191c0baa",
+    "game": "非游戏内容",
+    "confidence": "medium",
+    "reason": "数字方块题材动画与电视台激斗，无泰拉瑞亚游戏证据。"
+  },
+  "BV16mGQ6LEYj": {
+    "title": "hs天选之人测试2026.05.28",
+    "input_fingerprint": "dc416004c2af6f763305703158e0430c7bdd96f594e59a354c6b71019e41dcc4",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV17ANBzYEaX": {
+    "title": "【存蓝】最新视频上线，求关注！",
+    "input_fingerprint": "5fcf2c1f126ac20bf63d015a8f1f9c6406669df32224aa0bc939e30183fa8935",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "存蓝的新视频公告，标签绘画、记录，不按频道名归游戏。"
+  },
+  "BV17N3oziEai": {
+    "title": "把同一段Major赛事素材交给五位不同UP主剪辑，会有怎样的效果？",
+    "input_fingerprint": "acf5e058895b93ac4dc68a77a8e665f0e423ee7f630af6c0e53417d695e8ffd3",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV17Z4y1D7EB": {
+    "title": "关于抨击高仿和某个人",
+    "input_fingerprint": "2d7e7e0ef2719d709d956c47b011aced6bfbe047fa1e317dd13a320da42c8277",
+    "game": "非游戏内容",
+    "confidence": "medium",
+    "reason": "标题与描述均为对个人及高仿账号的争执，没有游戏玩法证据。"
+  },
+  "BV17d4y1o7Tg": {
+    "title": "【宇晨】连自信都没有你还玩什么马可",
+    "input_fingerprint": "4be66a45f614ceb5d5edff2f3b9881725e7de17df2644c4d2c6ba5fc4a66ef57",
+    "game": "王者荣耀",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV17fjA6EE5y": {
+    "title": "这谁绷得住，在天上给对面全杀了",
+    "input_fingerprint": "0a6b7e669a49e2c8d9d89676664eaad3213962b0754a463a588f9b9a9f967371",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV17p421m7sD": {
+    "title": "当我把号借给朋友",
+    "input_fingerprint": "59af234833be2f22644e0120a98b2a1940d1afe292b1c58eb49caae438669ec0",
+    "game": "崩坏星穹铁道",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history, tag。"
+  },
+  "BV17ww9zBEZk": {
+    "title": "职业选手也要用到的小知识",
+    "input_fingerprint": "10cd2b0e02f4128558e0095aced05682c37709a0eea9e1a78478e01f5cd62ae0",
+    "game": "无畏契约",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV18CgSzYE13": {
+    "title": "火柴人火影（第三期）！",
+    "input_fingerprint": "399b5a40d5dc44db848dd405214d2b4442e169dee980837af7054c14423a63c5",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "标签明确火柴人动画、火影忍者，属于动画而非泰拉瑞亚。"
+  },
+  "BV18H4y1M7eP": {
+    "title": "怎么又是封神榜！",
+    "input_fingerprint": "91715208c2eab0db94168bd373293bcc79fc2e41d31a1abb0a21e50c0080f919",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV18Q4y1B7hs": {
+    "title": "你可以不信命 但不能不信管老师",
+    "input_fingerprint": "1df7de485e5fc6bf26b1e9f8b78196162876c6645e517e9a79ae8ccf4c2010e3",
+    "game": "和平精英",
+    "confidence": "medium",
+    "reason": "KONE和平精英分部视频描述TC反应管泽元预测，主要为本队的电竞反应内容。"
+  },
+  "BV18U4y1n7aH": {
+    "title": "2021手游搬砖：8月份可以搬砖的手游",
+    "input_fingerprint": "127891fbe20a87b2e7b21ebcb370d3b0b75e9eebfbaaa1ac04d64489830a5526",
+    "game": "多游戏综合",
+    "confidence": "medium",
+    "reason": "8月份可以搬砖的手游推荐是多款游戏清单，未指向单款。"
+  },
+  "BV18c411d7en": {
+    "title": "专注某个英雄直至看到就会想起你，那么就已经成功了",
+    "input_fingerprint": "66a332971cfa691c63a7ab247f1cfc38814fffe37e1ed1e664b3db0ccb755c09",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV18dBiYREuu": {
+    "title": "在热身使用曼波变声器遇到曼波小姐姐",
+    "input_fingerprint": "a07905437ec46b291bddbdbe48c258a39c6d28a453db0cc6b5dfb0b047117dae",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV18e411y7R5": {
+    "title": "不懂就问 这个评分是不是综合实力",
+    "input_fingerprint": "02c36f1ab7444edefda4c7bbd6d5e4fc4cb9cbecd0ab394aab01923b3d95c172",
+    "game": "CS2",
+    "confidence": "low",
+    "reason": "评分语境与频道名CS2、同频道CS系列历史共同支持CS2；不能由混合历史直接选CSGO。"
+  },
+  "BV18k4y1K7yv": {
+    "title": "史瓦罗：她这么胡我顶不住啊！",
+    "input_fingerprint": "502f78e76cd5dfae45b6dba07c8c83e4f664e6cefe6f72d4e58f0043ec5d98e0",
+    "game": "崩坏星穹铁道",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV18kKp6eECF": {
+    "title": "当你不小心进入了黑乌龟...",
+    "input_fingerprint": "4da29f371e6da71b1b7c3aee27f0e85a437a03fab0ddaddd278dacc7636f8ea5",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV18yrfBQEUB": {
+    "title": "《狙击手 幽灵战士3》修改器:鬼武士模式开启，无限BUFF助你化身东欧战场不朽幽灵Sniper Ghost Warrior 3",
+    "input_fingerprint": "17e43d6fd1ccca2e0a0fe47d4b39d8ad90393178724e41c4db4c6922cf13c54e",
+    "game": "狙击手幽灵战士3",
+    "confidence": "high",
+    "reason": "标题、描述与标签均明确Sniper Ghost Warrior 3。"
+  },
+  "BV1934y1c7eS": {
+    "title": "《沙二Rush B实用快速烟雾》",
+    "input_fingerprint": "d778fa4663687915fa82db35fe197186dfc56b87ce4de8a10c0f5f6a5bd280f3",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1954y1z79Y": {
+    "title": "罗德岛凡尔赛文学大赏",
+    "input_fingerprint": "7df98a51e844dee3ec011f8d148b2a1685a822a747840b22b6a5bd1d7fc88c63",
+    "game": "明日方舟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, description。"
+  },
+  "BV196Lz6GExs": {
+    "title": "【关于我大哥浩太的故事】森村浩太成长之路",
+    "input_fingerprint": "20bc1cab4eec04df6672de3888f6635c3bedfffda46b00a6271472bf1eacd727",
+    "game": "森村浩太剧情游戏（暂定）",
+    "confidence": "low",
+    "reason": "标题森村浩太成长之路，封面为视觉小说剧情；按已有角色标题建立临时作品标签，尚未获得正式游戏名。"
+  },
+  "BV197uH6kE6X": {
+    "title": "我做了怪物猎人宝可梦-怪物猎人激战 目前做到了土砂龙",
+    "input_fingerprint": "f901741afae265dd5af0082a8ead9acd139ee53789ba30bf844eb4a7075a9b76",
+    "game": "怪物猎人",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history, tag, title。"
+  },
+  "BV199J6zTE9y": {
+    "title": "m0NESY：爹，你没死啊！你还活着啊",
+    "input_fingerprint": "d7c7b265819188492ab8f333cc292fea3a2fe6a4084aab290200939db3ae14b6",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV19CNZe4EJw": {
+    "title": "菲比飞行小技巧",
+    "input_fingerprint": "9ce229eeaf2e1871761c4914d338f92f286dd60bf0ab45326d5ec4f08b939401",
+    "game": "鸣潮",
+    "confidence": "high",
+    "reason": "菲比、飞行教程与两个鸣潮活动标签一致；空洞骑士只是频道名。"
+  },
+  "BV19E4m1X7JM": {
+    "title": "\"小小梦魇\"原制作组全新恐怖力作【生灵重塑（REANIMAL）】先导预告片观看反应【附预告片合集】",
+    "input_fingerprint": "da6f8eda8d4aaa61272c313de6deb09de126c769b53090960a3257afb3eaa3eb",
+    "game": "生灵重塑",
+    "confidence": "high",
+    "reason": "标题明确新作生灵重塑预告，小小梦魇为原制作组旧作背景。"
+  },
+  "BV19JaozmEKw": {
+    "title": "一个视频让你知道致动这个品牌有多离谱",
+    "input_fingerprint": "6080db0faad4e9ae41641ef0e93160b26cbab7f6ab2b734d28d8018b6c8459cb",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "致动手柄品牌评测，不是崩坏星穹铁道玩法。"
+  },
+  "BV19JgRzWEo3": {
+    "title": "以前也没人告诉我，做了这些事就会找不到发行啊……😭",
+    "input_fingerprint": "f46494a0063b4d43bdd9755d975188d7d3a2d071313f14ad71ad1f00d5f9a69b",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "游戏开发发行、商店页曝光的经验分享，没有具体游戏主体。"
+  },
+  "BV19JpB6pEjv": {
+    "title": "牛来怎么越看越眼熟？这不就哀木涕吗",
+    "input_fingerprint": "1db1cf40d93302bac486c3f9e4e4981593d12aa321411ad3a1764f78d9943f38",
+    "game": "我叫MT",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：tag。"
+  },
+  "BV19M411G7Dz": {
+    "title": "卡芙卡坐大牢被卸妆",
+    "input_fingerprint": "ff825dab3faa4147dbf9345984389b406124ae035279810703a3735f2e5a33c6",
+    "game": "崩坏星穹铁道",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV19V4y1z7d3": {
+    "title": "传奇手游搬砖讲解，新手搬砖高爆挂机地图推荐，官方回收版本。",
+    "input_fingerprint": "dda47453960ee458790595356e45543e5fab58f275c053ccfc8bc3e9e86f3aa3",
+    "game": "传奇",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：tag, title。"
+  },
+  "BV19YKwzFEr4": {
+    "title": "曼波不要伤害你的队友",
+    "input_fingerprint": "f356618d906cbf9cf95f2d2f6bad0e3160db48b843eff3ddfc6a0541c375fd97",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV19ZTpz4EdJ": {
+    "title": "作为一名牛头人的资深爱好者  steam游戏推荐",
+    "input_fingerprint": "9555e32eb37da5768b60856b52f21ab72d781d120e73c243b86c71011fffdc33",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "Steam游戏推荐，评论明确提到第三款游戏，属于合集。"
+  },
+  "BV19cfBBGE8D": {
+    "title": "2026-02-23 23-34-32-642 继续备战战队赛",
+    "input_fingerprint": "b037ea1e402f5682b4c29f2b0847b52dffac79b7e63737650902a2178eae5f3a",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV19dPde2EgE": {
+    "title": "【研究生出品】魔王c+来了都躲不开的刁钻自助闪",
+    "input_fingerprint": "ae0dd64556d439213b04280b086414a007c227321221f463bab6c82ce1b32087",
+    "game": "CS2",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV19e411a71N": {
+    "title": "原神代肝代练，也接崩坏星穹铁道代肝，接官服b服米服国际服，可全程直播，需要详谈",
+    "input_fingerprint": "7edd83118a7fb29b2d7bad5b774edf21c926587970afa240e72aa73d8c517450",
+    "game": "原神",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_profile, creator_strict_history, tag, title。"
+  },
+  "BV19h411n7wR": {
+    "title": "写真谁还没有安排！！！",
+    "input_fingerprint": "a9830f4fe94b25f77df3bee1605fb1de3a73a28d99ea6c20779d8e540998554b",
+    "game": "非游戏内容",
+    "confidence": "medium",
+    "reason": "标题写真安排，未出现游戏玩法或赛事线索。"
+  },
+  "BV19y61BnE7N": {
+    "title": "为什么曼德拉草不能吃？",
+    "input_fingerprint": "60d07d2a598bb2d412c7e424b728502ea88cd3676a62afc9ea44bb661617d077",
+    "game": "饥荒",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_profile, tag。"
+  },
+  "BV1A4Gp6TE2C": {
+    "title": "其实没必要一直强调我们进淘汰赛了这件事",
+    "input_fingerprint": "a14996ac14a527b5f18afee0378c645f29d5a2f8f3f342315b25664ce845ad80",
+    "game": "英雄联盟",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1ABQZBPEz4": {
+    "title": "ESLONE伯明翰XG对抗VP致命肉山团",
+    "input_fingerprint": "a95e5bf6f7caec64713a779dbf8292bd1332d7a7c6f4a50c7c568f4ebeca7353",
+    "game": "DOTA2",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1AX4y1k7GK": {
+    "title": "终于来了！DOTA2今日凌晨发布7.33大版本更新，全新地图+跨世纪联动CSGO，一起来看一下吧！",
+    "input_fingerprint": "d4338a90281d2e45b416b376e7b968a978a8aabe11b155d19da9a544756348e2",
+    "game": "DOTA2",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history, creator_tag, tag, title。"
+  },
+  "BV1AZjszBERg": {
+    "title": "瘾大的战车！",
+    "input_fingerprint": "5e620231194fcfa3c613dadae45889a8c5bbd30af03b66ac308416275efc5bca",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1AbD1BZEco": {
+    "title": "当你不小心进入了黑乌龟...",
+    "input_fingerprint": "8462fa291f0b8ca1b7df1ae128070cdc58cf41d1d013addf613b6e38edd00c52",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV1Ah41177q4": {
+    "title": "2023年最佳国产3A居然是部黄油？？",
+    "input_fingerprint": "c6ea406f3b625f2812ea15a92e1a6765dc44665030cc00793830b82956e19d41",
+    "game": "黄老饼梦游惊奇",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：description。"
+  },
+  "BV1Ah411S7wy": {
+    "title": "ShowTime大泉一穿六",
+    "input_fingerprint": "1f8b542b1d38b7912987d24f0c6a03405ab147549ac1168a527e52f816267c4a",
+    "game": "和平精英",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history, description。"
+  },
+  "BV1Ah411X7N8": {
+    "title": "保安有什么坏心思呢，只是想送小猫咪一个大温暖~",
+    "input_fingerprint": "7d867bbe69dbd76c7a1228c63c8632a02b5aeaf309087e507a0095cf62e6d9a3",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1Avnqz2EBf": {
+    "title": "双枪射速拉满,连点器不演了？",
+    "input_fingerprint": "85aca39717d6b1e597e98a897f8fa4bb513efc58f83cc78cced9a00c467a112b",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1AwwseiET4": {
+    "title": "很多人都没意识到一点",
+    "input_fingerprint": "dd5800f07c38890fc734695d06d7e1ba77b954cbae4d9f2f76223596d189eb58",
+    "game": "明日方舟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, description, tag。"
+  },
+  "BV1Ay421i7Pk": {
+    "title": "崩铁玩家VS原神玩家",
+    "input_fingerprint": "792bc20f041f6666ed07f8b26ed0dc4167dc32f8ee182c6b1dd51e70259dd15e",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "标题明确比较崩铁玩家与原神玩家。"
+  },
+  "BV1B14b6EEW8": {
+    "title": "这就是贼吗？可太好玩了",
+    "input_fingerprint": "60001689d0a2a90c597d383c124bc8fcae137e224bc9be49629ba7d9b29bbe4e",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1B5411d7YW": {
+    "title": "《枪手是狼，医生是猪》",
+    "input_fingerprint": "01e97f5193f6a69367283177f47e0456b2719c7f6d25b03929054b93e1864911",
+    "game": "Dread Hunger",
+    "confidence": "medium",
+    "reason": "dread hunter、开船、狼人杀与枪手医生角色共同支持Dread Hunger，非CSGO。"
+  },
+  "BV1B5a16GEZp": {
+    "title": "初中生独立游戏开发-AI建模，建模多次分部位生成或拆分组合而成，耗时较多自己渲染和优化材质和拆分和优化整体，持续制作中，CG过一过就出炉了，只不过最近学业繁重",
+    "input_fingerprint": "4236cf4f7350210dbc1d47d44eaf668688467b28e1177decb9369cb157d6e672",
+    "game": "天火行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_profile, creator_strict_history。"
+  },
+  "BV1B76BYjE2d": {
+    "title": "杨戬和大圣先打哪个，先打杨戬还是先打大圣，先打大圣还是先打二郎神，先打大圣再打二郎神可以吗，先打大圣残躯再打二郎神然后再打大圣残躯",
+    "input_fingerprint": "82f02a218b77d5d25388af0f30f5a47db911261bfc21acdef7159e60409ab631",
+    "game": "黑神话悟空",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1B9e4enEMe": {
+    "title": "超帅的闪避教学",
+    "input_fingerprint": "caf391ca98f768ab90e4f2dec2d98073e31499c56c07fe2b3f3afcdded3c64aa",
+    "game": "永劫无间",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1BC411E7qD": {
+    "title": "五周年新干员实战一周总结（维什戴尔、逻各斯、魔王特蕾西娅、医疗阿米娅、历阵锐枪芬、辅助车Rhono-0）",
+    "input_fingerprint": "295071047f3398d82f44512c0095bba666892bdcc8341f7b3bfd630853e120ad",
+    "game": "明日方舟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1BJnFzwEGw": {
+    "title": "不碰沙2将减少80%的压力",
+    "input_fingerprint": "c09c8661b4d7d0d44cd9b2290fbc698d8b48f963f7037c00ba02b5966ff05588",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1BQfKYBELB": {
+    "title": "顿悟小片——瞄准急停开枪",
+    "input_fingerprint": "25549721ed1ac589d90efc9489fa386590fc8cd3abfbd7756950d259528d7654",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1BS4y1M7UQ": {
+    "title": "【阿克尚看完就会】| Tua妹的英雄图鉴——影哨",
+    "input_fingerprint": "1188b86ea489e852cd0981eb7887d9a288fae601f9aaa218d30472310a1eadb0",
+    "game": "英雄联盟",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1Bi42167i9": {
+    "title": "当我把鲨鱼妹的滤镜关掉时……",
+    "input_fingerprint": "488d81d4a26eac8a04ad43f2c517b9fa3c1b4d9ce0faee8a25ab99ca73c474f1",
+    "game": "绝区零",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1Bkj669EuR": {
+    "title": "锐评【本周绅游】有那些值得游玩",
+    "input_fingerprint": "7833a82aa224e7c5f079cc1f8449a8a6c1b789ca5a649ba1341d69b1303fd772",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "标题本周绅游有哪些值得游玩，明确多游戏推荐。"
+  },
+  "BV1C6hv6DEgF": {
+    "title": "我制作的怪物猎人宝可梦游戏 抽卡系统展示 怪物猎人激战",
+    "input_fingerprint": "53312f87ea3b27779bd235ec4437db6a75ba1a9a8d720ccb0fe682d788a66605",
+    "game": "怪物猎人",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history, description, tag, title。"
+  },
+  "BV1C7CbYKES8": {
+    "title": "“我是完美860分，我看不出我有什么问题”",
+    "input_fingerprint": "ec56516bf0d01dee2760c28df2aa723102001c0313755918e1ab5d70d8d393ce",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1C8411s74o": {
+    "title": "请问我的蜘蛛侠真的需要救赎嘛？？？",
+    "input_fingerprint": "cf0eef0faa67f70f0e2e9a812ccc5fb48df1e7e4d5c4d7d76dd07b6056a45b4c",
+    "game": "Boneworks",
+    "confidence": "high",
+    "reason": "描述直接写游戏Boneworks；蜘蛛侠为VR整活主题。"
+  },
+  "BV1CEepzMEku": {
+    "title": "小蜜蜂猎鹰技术暂停局内聊天记录，全程爆笑",
+    "input_fingerprint": "77b782e3d1a2bee3ae12dd49909593f13763cae1bd79f733802e5fdad92f199f",
+    "game": "CS2",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_profile, creator_strict_history, tag。"
+  },
+  "BV1CGT7zXEn2": {
+    "title": "「以梦为马，不负韶华」",
+    "input_fingerprint": "a24fa846d3cc0cf3f2e648e5570f88796a247dc327c207990550f60db5e45521",
+    "game": "千禧梦",
+    "confidence": "medium",
+    "reason": "该游戏官方开发频道的中式梦核高考主题展示，按作品千禧梦归类。"
+  },
+  "BV1CKyUzBEkv": {
+    "title": "⚡神救场！⚡",
+    "input_fingerprint": "912addd24d668cb49c97de9c554c7cfb3f0e2bdcc2ec76aa8046c9af1922455d",
+    "game": "古墓丽影9",
+    "confidence": "medium",
+    "reason": "标签古墓丽影、劳拉与同账号古墓丽影9历史支持该作；不选多数历史最后生还者。"
+  },
+  "BV1CWg96QEdR": {
+    "title": "来模仿一下鲤鱼的新版咒语",
+    "input_fingerprint": "6d7ffc307c5586d8aa62af46f07c53b4e9f8dcb34da9e3812bedbebef27111a1",
+    "game": "非游戏内容",
+    "confidence": "medium",
+    "reason": "标题模仿鲤鱼咒语、标签模仿娱乐，无具体游戏证据。"
+  },
+  "BV1CXuT6pESb": {
+    "title": "这期视频全是干活谨慎观看！",
+    "input_fingerprint": "5949340be31f5d9a0ba57efd6ae4d18352a6de74ead5e73aae23c6c4c1f73e48",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name。"
+  },
+  "BV1Cb2HYxE7Z": {
+    "title": "“你只是情绪进入了死胡同，不是人生进入了死胡同”",
+    "input_fingerprint": "c1558487929de62bf7cbfa6be834710cb48564681c0571f5d8df336ed9499fed",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1CeQoYqEHz": {
+    "title": "顿悟小片——像donk一样移动",
+    "input_fingerprint": "3848d0d707cad39ee4f9567f5df90d8963f245c092731b5bb3f590005ec2b93f",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1Cj421m7tk": {
+    "title": "新作上线，快来看看！",
+    "input_fingerprint": "d2348b51cf2886aebb8c825c7889b90f9259f2a75f1351c5359ac711bd1f265c",
+    "game": "多游戏综合",
+    "confidence": "low",
+    "reason": "抽卡、沙雕、竞技游戏的新作公告未给出名称，保留为泛游戏内容，不由塞尔达频道名虚构具体游戏。"
+  },
+  "BV1CnyozcE4F": {
+    "title": "赛季末了，每天打打活跃就下，竟然爆了狂欢圣杯。",
+    "input_fingerprint": "130e902c017b34fba285bf73dff958c19e4c37632ee529d75c2e52b3d6cea05d",
+    "game": "香肠派对",
+    "confidence": "high",
+    "reason": "视频标签明确香肠派对，标题为游戏内掉落狂欢圣杯。"
+  },
+  "BV1Cuao6LEHK": {
+    "title": "忘起甲了怎么办",
+    "input_fingerprint": "a6050a2c535701d7c711bca11f10ce92db32f67e24daae7d807742508a882206",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1Cv4y1k7u4": {
+    "title": "轨道炮大狙精彩时刻（字幕版）TANKSALOT坦克大战",
+    "input_fingerprint": "5968625afeacc0c7c7786967940b069f4e2cf26d6bf3ea0008348e7630bd96e1",
+    "game": "Tanks a Lot",
+    "confidence": "high",
+    "reason": "标题直接写TANKSALOT坦克大战。"
+  },
+  "BV1D4411g7fP": {
+    "title": "【这不是tnt】寒冰飞镖大招成了天女散花？？？",
+    "input_fingerprint": "a55b415bce00839f8ce0c2f899f2bba9cf616d200d13e31aaa249b8d9e2ad124",
+    "game": "这不是TNT",
+    "confidence": "high",
+    "reason": "标题、标签和描述中的tnt手游共同指向这不是TNT。"
+  },
+  "BV1D5411g7n5": {
+    "title": "国内最好的宝可梦网游，带着全服唯一超梦去PK（跟pokemmo干仗第三期）",
+    "input_fingerprint": "9c2d24208821c13469589b8ce5014b05e542c41b3eb787710030d32e1a13e9af",
+    "game": "宝可梦",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_profile, creator_strict_history, description, tag, title。"
+  },
+  "BV1DJ411X7D9": {
+    "title": "小抠脚难言组队叫嚣虐官方？这次摊上大事儿了",
+    "input_fingerprint": "3485e8b13a592b1e6733539c8bfd801ebd01e69ceee254b16a6f73387837f7ff",
+    "game": "和平精英",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, tag。"
+  },
+  "BV1DJ411n7jy": {
+    "title": "寅子欢乐秀每日一笑73：不负真人我定不绿你",
+    "input_fingerprint": "5643151475c82080a4aecee49afb8a7719d93b014cacbccdc74eef88aa376925",
+    "game": "沧海仙途",
+    "confidence": "high",
+    "reason": "标签明确橙光游戏、沧海仙途；原神代肝是频道名。"
+  },
+  "BV1DRgGz8EUM": {
+    "title": "开局就挂机的都是些什么人？",
+    "input_fingerprint": "de5e5a0e5056d6ef1ae1c376d415df409b419de3c31f10898368e54ce7ee64d7",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1DV5v6HEe5": {
+    "title": "5分钟让你爱上猫咪",
+    "input_fingerprint": "f19ff797382fbb0f94eee36b55d160b7c1e2a5ac6a389199e1c64114349aecb9",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1DVNAebEiz": {
+    "title": "【神人TV】1900小时卡在完美D+的水友居然怀疑自己智力",
+    "input_fingerprint": "f7ed1263028fe7fae064ab97f9d4f8c3852f1f03881b6753dacbbfc5b7dca4ae",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1DVxyeAEH1": {
+    "title": "【Mekkablood: Quarry Assault】",
+    "input_fingerprint": "53e91cf44c3a9d70ba9c49b55f80debbe8ebbf32e79800eb35f147caa94fc7bb",
+    "game": "Mekkablood: Quarry Assault",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：title。"
+  },
+  "BV1DYXsBHEut": {
+    "title": "这是一只不明生物的“大脚”？",
+    "input_fingerprint": "5b637be13e8977167d7077a9721ad693844228c80e875358c3343784ea835a5e",
+    "game": "饥荒",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_profile, tag。"
+  },
+  "BV1DZ421J7tF": {
+    "title": "【哈德杂谈】独立游戏别踩坑，第2期",
+    "input_fingerprint": "612548125711989292ced74e1680a7bccf0b72140545ccd7a811c93d9f976de9",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "独立开发经验杂谈；逐鹿战棋链接为作者固定推广而不是本期主题。"
+  },
+  "BV1DZNV6BEA3": {
+    "title": "最近的航天太阴了 去其他地方豪两把",
+    "input_fingerprint": "72850d86a28461bef1ff01ebed1841e3467b96d2dab40c310f0481f0573a9002",
+    "game": "三角洲行动",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history, tag。"
+  },
+  "BV1Di4y127tf": {
+    "title": "RTX3080笔记本运行虚幻5黑客帝国觉醒DEMO",
+    "input_fingerprint": "fe679195eba84b8778c7cf3bc5b7959134624628d2a5e281996e75a09133a45d",
+    "game": "黑客帝国觉醒",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：tag, title。"
+  },
+  "BV1DkjezzETP": {
+    "title": "dyrachyo的快乐生活",
+    "input_fingerprint": "e365cad96143eab72fb893a7684479becb7403c71fe808177f76f0fd6c8f5010",
+    "game": "DOTA2",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history。"
+  },
+  "BV1Dp421C7wN": {
+    "title": "老实说兄弟们职业哥打B是深有一套！",
+    "input_fingerprint": "a381dc4dbb1345edb78c7bce9fe6b0a33492b88068e5a2054a56d4943c33646d",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1Ds421w75G": {
+    "title": "再见了派蒙，希望你喜欢这三年来属于你的戏份。",
+    "input_fingerprint": "dbedb6f27c7e727a43c340271c035f919c0313d05d79846d961535c8d198e7f1",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "标题派蒙和三年来的戏份直接指向原神，鸣潮标签为混用推广。"
+  },
+  "BV1Ds4y1D7Zf": {
+    "title": "崩坏星穹铁道 瓦尔特就是崩坏三的瓦尔特",
+    "input_fingerprint": "c26e5a138415b283826fcb06e3f3093a936854ec3099ac5f86d57670c0079979",
+    "game": "崩坏星穹铁道",
+    "confidence": "high",
+    "reason": "标题崩坏星穹铁道瓦尔特，崩坏3是讨论角色来源的背景。"
+  },
+  "BV1Dxc4z5EmQ": {
+    "title": "火舞如何对位妲己，教科书级别压制",
+    "input_fingerprint": "2e1e89c7591b12fa94e8e14bd228da2db5357496c5dc23f151cdbdbd0353e662",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1DzWX6fEoW": {
+    "title": "哈哈哈。我晚点来播比赛。",
+    "input_fingerprint": "8c09eeda5e7c7c89ae36f0bc6b417a3baee48ca36c534856690fcd3d6dbb595f",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "喵星人、搞笑及晚点播比赛的个人动态，没有比赛游戏画面证据。"
+  },
+  "BV1ED4y1i7oP": {
+    "title": "世界级动力小子，操作流畅堪比动力老子",
+    "input_fingerprint": "967774bc7d60d9662953eda684d6719b50a4b39b87a05fd2539a5a67e9f7c6fb",
+    "game": "APEX",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1EN4y1B71S": {
+    "title": "难他天！YYF打桩十秒测秒伤，被弹幕嘲讽后：我就看十分钟经济不行吗",
+    "input_fingerprint": "85e8329985e620edcd84a9999976a6dfad722799eadcc87282abea9dd3190a28",
+    "game": "逆水寒",
+    "confidence": "medium",
+    "reason": "MMORPG、YYF打桩测秒伤语境，非DOTA2对局；结合该账号的跨游戏内容近似归逆水寒。"
+  },
+  "BV1ESyPYwErs": {
+    "title": "莱欧斯利你5.2复刻了！目前1190抽，加油！哈哈哈哈哈哈哈哈！",
+    "input_fingerprint": "f76c334170026d687cf1f040386c897305d25c88df18967f14ee9685bdcdf6e6",
+    "game": "原神",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_strict_history。"
+  },
+  "BV1ETFYe7E7K": {
+    "title": "世界名画：火猫在放无影拳",
+    "input_fingerprint": "e3b03cea90be6d60b6aad9a5ea16c90c853dd95623fa282bdde411012c256908",
+    "game": "DOTA2",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history, creator_tag。"
+  },
+  "BV1EW411W72S": {
+    "title": "厉害了！你可以在《魔兽争霸3》里玩《魔兽世界》了！",
+    "input_fingerprint": "3507d2e966d4696357764436e9cc0b566a2641d5fd0a0f936960f361d222ed6f",
+    "game": "魔兽争霸3",
+    "confidence": "high",
+    "reason": "标题在魔兽争霸3里玩魔兽世界，描述相关游戏魔兽争霸，主载体是魔兽争霸3。"
+  },
+  "BV1Ea4y1d7AY": {
+    "title": "《 穿 越 熊 线 2.0 》",
+    "input_fingerprint": "4596c35921c76aad4e5889827828a1b5345d66b8c96f51f77ecb671088ce69e1",
+    "game": "我的世界",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history, tag。"
+  },
+  "BV1Efu8zoE5P": {
+    "title": "进来听小花唱Zombie on Your Lawn！",
+    "input_fingerprint": "df9623d44b77552ace8fc18e43ebb7d64ff584901cf84d72ca99b62452c94857",
+    "game": "传说之下",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history, tag。"
+  },
+  "BV1EmdqB3Ec4": {
+    "title": "洛克王国世界代肝价格表洛克王国代肝代练接地图探索精灵图鉴异色托管养成欢迎各位老板下单同行摆摊点赞即可",
+    "input_fingerprint": "e530254c07be0dfc4674a5e120e55cd5f4b6590810055611f1b90feabea4de60",
+    "game": "洛克王国世界",
+    "confidence": "high",
+    "reason": "标题开头明确洛克王国世界代肝。"
+  },
+  "BV1EymuYDEJN": {
+    "title": "【Holstin】",
+    "input_fingerprint": "8608be617a71064e91ec75d78e7960add4dcfa69cd0de1a10e3804af890cefbe",
+    "game": "Holstin",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：title。"
+  },
+  "BV1F14y1H7fx": {
+    "title": "十个邀约任务隐藏成就，早看早做完",
+    "input_fingerprint": "ef9eb122cc8ee7a463097e48687420274bf793120bc81fd35e56900fc854ebb9",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1F1yJzJE3w": {
+    "title": "拆墙模拟器Punch The Walls游戏安装教程",
+    "input_fingerprint": "ab90457e21620f41c6b78fefb97bac54545b090fd65a54b1d3d9abd302cf467d",
+    "game": "Punch The Walls",
+    "confidence": "high",
+    "reason": "标题直接写拆墙模拟器Punch The Walls安装教程。"
+  },
+  "BV1FLZmYHEBB": {
+    "title": "报！群里有大佬把老猫话解密出来了！",
+    "input_fingerprint": "de56b8e8123188579a217176ecf5deb98816bbb5d341f44939e61b61d301e085",
+    "game": "明日方舟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, description, tag。"
+  },
+  "BV1FZ421u73o": {
+    "title": "闲来无事，出了一辆80%自创的车，极度能扛，但是娱乐",
+    "input_fingerprint": "0de7979d9fa56e7f131f523650a96fb37ed48bfbfbe7399f0dac138a4d1608d9",
+    "game": "重装上阵",
+    "confidence": "high",
+    "reason": "视频标签重装上阵，标题自创车和肉车玩法吻合。"
+  },
+  "BV1FaV46VEAe": {
+    "title": "hs天选之人测试2026.05.29",
+    "input_fingerprint": "5b3a7207b706dfb18df20c77a796c781300ac960dc88fe643a640b0d86362322",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV1Fe411S71v": {
+    "title": "23年的故事已经完结，24年我会更加用心给大家带来快乐和教学，属于我们的故事从未终止",
+    "input_fingerprint": "0e5b4dc83a53c72b6fe2e413c8048b09249f445945015acbd159461ba797541c",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1FffYYUEqx": {
+    "title": "我不想说的太失礼",
+    "input_fingerprint": "d45b5968f48cf748dc3b2f383c9edc84206459fb758067476cb7527002f78347",
+    "game": "明日方舟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history, description, tag。"
+  },
+  "BV1Fr4y1v7HE": {
+    "title": "原神和谐了，崩坏3就是巅峰。",
+    "input_fingerprint": "6dd315012e573e17449121def5cfa176c2bb369bbe013f56de27a67de9f42a6d",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "标题明确比较原神与崩坏3的表现。"
+  },
+  "BV1Frn2zeEiD": {
+    "title": "邦多利和世界计划到底有什么区别？附两款游戏的日服下载登录汉化教程",
+    "input_fingerprint": "bb9ba2f0d10aa7250fa624b29ff1b62196db2f99896b5758c62d7b9761e4743f",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "标题明确比较邦多利和世界计划并介绍两者安装。"
+  },
+  "BV1FrvNzWExP": {
+    "title": "我坐挂车被封禁了",
+    "input_fingerprint": "92a7c90c46267cc42a0d59e3e0c688bec569611efe0b65cd7ee74bd582c67dcc",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1Ft421N7tP": {
+    "title": "曾经的我你爱搭不理，现在的我你高攀不起",
+    "input_fingerprint": "77afbafb6fc7fe0f94e509d3d0a8bd613d438696c69308c463e9c12750fc0996",
+    "game": "崩坏星穹铁道",
+    "confidence": "medium",
+    "reason": "标签克拉拉、星穹铁道，原神为并列背景词；主体角色来自星穹铁道。"
+  },
+  "BV1G9XKY1Er8": {
+    "title": "“没有天赋，那就让努力成为天赋”",
+    "input_fingerprint": "cdc9008725c222d8a0b7f1109746e32eb26748772f20ca3ccd0ecd0ec9868d41",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1GN4y1c74W": {
+    "title": "【WBG备战间】杨某人约瑟夫四抓，备战间场面一度失控",
+    "input_fingerprint": "736767c1d11bcc5f3a8a121eb0a9de392eef29cfd79ae173d40dca8ffdd938f1",
+    "game": "第五人格",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1GT411z7Un": {
+    "title": "铁杵磨成针！”禁忌「孤独的葬礼」“收取纪念",
+    "input_fingerprint": "beba9fe10db3a676dd26874df2bf14f0ca8e8df6cda7bda2af463eebed3eba8b",
+    "game": "东方慕华祭",
+    "confidence": "high",
+    "reason": "标题符卡禁忌孤独的葬礼，标签明确东方慕华祭与芙兰朵露，非空洞骑士。"
+  },
+  "BV1GbfhYhEVg": {
+    "title": "老弟，你咋破防了？",
+    "input_fingerprint": "c05677b3c79dfbf8a3d115510acfd4b6c7567d289bde353e72d03dc4ea63682e",
+    "game": "Sprunki",
+    "confidence": "medium",
+    "reason": "封面显示Sprunki风格角色与拖放图标，非泰拉瑞亚；按节奏游戏系列近似归类。"
+  },
+  "BV1GeioYCEpP": {
+    "title": "一首暖你太美送给大家！",
+    "input_fingerprint": "3237232b2257b30f9a765e6d0246b6c27555c19158f151ca97609deaae3ec0a0",
+    "game": "无限暖暖",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：tag。"
+  },
+  "BV1GmwteaEeU": {
+    "title": "赛尔号最新力作，想在米游新春会上看到赛尔号",
+    "input_fingerprint": "d356345de04b4ca5bd83bb1d88956e0e3a9e6c8dda4b69cd566dbf506e7e90ec",
+    "game": "赛尔号",
+    "confidence": "medium",
+    "reason": "标题两次点名赛尔号，星铁激励和频道名不替代视频本身主体。"
+  },
+  "BV1GoNi6BEJo": {
+    "title": "我这战绩还重开吗？",
+    "input_fingerprint": "b65ee7eea42d5918f6f5d9a1e9a895200448327c4ca0016ff88eef8d1f421150",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1H3411C7Kk": {
+    "title": "9.25 IG vs EDG赛事精彩集锦",
+    "input_fingerprint": "3b6746c668ac647251a0fffb02a02ba3b8036ded56fb85b0d1578a266d166ace",
+    "game": "英雄联盟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_profile, creator_strict_history, description。"
+  },
+  "BV1HD7mzvEpi": {
+    "title": "牛牛我可以喜欢很多  但是纯爱我只能拥有一个  Steam6月游戏推荐",
+    "input_fingerprint": "94de1ddf3f670c26eb82dc569afb57c2c921eb6a9f906d9752ec5a391c18402b",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "Steam六月游戏推荐，描述与标题未限定一款。"
+  },
+  "BV1HEAmz4EAr": {
+    "title": "梦幻联赛S28小组赛第二阶段。锅锅蚂蚁残局三杀拿下比赛。",
+    "input_fingerprint": "f545ac91803bf6b29912168b232d807fe6a8d86e29d3ac1e245a33df47ddbdda",
+    "game": "DOTA2",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1HEe3zzEoj": {
+    "title": "倒反天罡",
+    "input_fingerprint": "de5a03f6ae92719f11ffb98e961dd1ad2a3a7dafd59d49e0d2bcd98786d6157b",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1HH4y1s7NS": {
+    "title": "Steam新家庭组规则介绍以及注意事项",
+    "input_fingerprint": "a72b121c88ff199514189641c9dcfa55843a203d3c134ac51b0dcbadac24ffb8",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "介绍Steam家庭组规则与注意事项。"
+  },
+  "BV1HNzzYnEEX": {
+    "title": "Daeny断开连接",
+    "input_fingerprint": "b345ac5f5f652a7d51c93f481fa0f8212d6bffec466b54ee725ddd11b4d4f26d",
+    "game": "英雄联盟",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1Ho4y1b7A2": {
+    "title": "干M哥",
+    "input_fingerprint": "1165d8952f4f614838d95b37eb2e84758b698f434908d8ded292690ce28e27f1",
+    "game": "加查",
+    "confidence": "medium",
+    "reason": "本视频唯一具体标签是加查，不按泰拉瑞亚频道名归类。"
+  },
+  "BV1HwC8YKETH": {
+    "title": "逆天文案。。。",
+    "input_fingerprint": "1764c07b816a51114964bc4da0a8620664dd1e15c31503cb9ff7ccb465c0f004",
+    "game": "绝区零",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_strict_history。"
+  },
+  "BV1Hy316cEK2": {
+    "title": "和野人已经形成了一种禁忌的关系..",
+    "input_fingerprint": "bc0a8c4e2463b4d0a09ce63feb46782b01affc1c0eb0b07dd5b36b00ebf0dda6",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV1Hz5FzoE26": {
+    "title": "打的就是精锐",
+    "input_fingerprint": "66c4fd1cdeee43b971b1f5f3cd89a47bd5dc2fc06f044ad446ca1b6d3067c3f7",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1JAugzeEFJ": {
+    "title": "天禄狙击手有多恐怖？DANK1NG在5EPL砍出2.26rt",
+    "input_fingerprint": "a0225d5a3bf49f39f6fc41dd58784fbcdedf27183d41a260ae781c27be425c6d",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1JBnh6gEgw": {
+    "title": "代理人档案丨卡芙卡",
+    "input_fingerprint": "7b59490c9597ea04edc7c2e18fe542aee84cdc82a285e5fdf9f2bb24794bc6aa",
+    "game": "绝区零",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history, tag。"
+  },
+  "BV1Jf4y197Cv": {
+    "title": "看安娜玩家用echo变成安娜杀完",
+    "input_fingerprint": "86fca5307a74ecd3a5ced90da95ab04ea98f3f808fcc363e43bba054d1bece30",
+    "game": "守望先锋",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, tag。"
+  },
+  "BV1JmGgz5EBi": {
+    "title": "[中文]神人tenna的绿/红/蓝幕艺术字(含音效）",
+    "input_fingerprint": "f88a0ab2ffb1bae972724f31927566a7327122eda78aafd77f53f80e7153e8f8",
+    "game": "三角符文",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：tag。"
+  },
+  "BV1Jo4y1E7BA": {
+    "title": "刚买你就能玩1500小时是吧(恼),就玩了\"亿\"小会儿罢了！",
+    "input_fingerprint": "e6ddca70df1285a318105540ec3d1af4205a9a55644929038cab2826c0990295",
+    "game": "深岩银河",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：description, tag。"
+  },
+  "BV1Jo4y1V71a": {
+    "title": "【独立游戏】辞职半年后，我放弃了第一个独立游戏项目",
+    "input_fingerprint": "2ddfaa3ca54e562c43583de9612cc850051f8594a4a3424ce9564f1ab7c569ba",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "讲述独立开发项目失败和经验，没有已发布游戏主体。"
+  },
+  "BV1JuofB6EvP": {
+    "title": "嘴上说说就算了，谁不想开车的时候点右键看塔吉多",
+    "input_fingerprint": "70bd41481b4cb23f3c9b2f061eb6bb8077196bdf432329b0fc330006f0081a7c",
+    "game": "异环",
+    "confidence": "high",
+    "reason": "异环公测创作激励、塔吉多角色与开车语境一致。"
+  },
+  "BV1K34y1i7cj": {
+    "title": "一款只做了两关的“骗钱”游戏，却有96%的好评率？？",
+    "input_fingerprint": "b0bd3878e6b9e6802cc6e24f9d84d34b0c460970d0d8993ac1659949e606524b",
+    "game": "星座上升",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：description, tag。"
+  },
+  "BV1K3tDe2ETG": {
+    "title": "夫人镜子不可怕，找个二楼就安静多了",
+    "input_fingerprint": "a0ac1ae78cd13d07cc03c7e81fb453d23e6643043fc1912319634bcc045f4708",
+    "game": "第五人格",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history。"
+  },
+  "BV1KHgczWERY": {
+    "title": "田园风建家",
+    "input_fingerprint": "4b7ffd4b8918e4f7e25087f32adacbae424e1b399f069b429f06106306841992",
+    "game": "饥荒",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history。"
+  },
+  "BV1KJ411Y7Fr": {
+    "title": "弘历卡牌【冷暖自知】剧情|后宫秘史|后宫宛如传|人生若只如初见|爱江山更爱美人|我在大清玩暖暖|陈婉君|弘历",
+    "input_fingerprint": "dabd52336a93ab8374d66613b082ec674515a08fc1fcb185964e3bc96f5e41a8",
+    "game": "爱江山更爱美人",
+    "confidence": "high",
+    "reason": "作者描述明确多个名称属于同一游戏，统一同作别名。"
+  },
+  "BV1KMimY6EUf": {
+    "title": "熔炉密林 自制宝石界面UI 分类按钮+护肝按钮 提高游戏体验",
+    "input_fingerprint": "ac4e5ec5ed5b661a38ab46f3c2a0bf51ea9bc2179c36064cdd75274273dcff4f",
+    "game": "熔炉密林",
+    "confidence": "high",
+    "reason": "标题明确熔炉密林宝石UI模组，饥荒为作者其他直播内容。"
+  },
+  "BV1KVVs6mEYb": {
+    "title": "小羊",
+    "input_fingerprint": "57502c34b4fcd05884784e30febe0305a77b527e73ffe136a71e754f3253462e",
+    "game": "明日方舟",
+    "confidence": "medium",
+    "reason": "封面小羊角色及外观支持明日方舟角色二创，终末地活动标签为弱推广，不能当作终末地实机。"
+  },
+  "BV1KZf4BvE6u": {
+    "title": "#创游世界发现好游戏",
+    "input_fingerprint": "a1f0427edbc15398a885933cdd124232c0a3f735d582b49f41dc8ba87e8f2576",
+    "game": "创游世界",
+    "confidence": "high",
+    "reason": "标题与标签均明确创游世界。"
+  },
+  "BV1Kb4y1g7UN": {
+    "title": "【哈德杂谈】为什么做游戏这么烧钱？",
+    "input_fingerprint": "bb112fe9491a51006e593d39140c2ba17ace857f28ad74465f315c2a74ffaf3a",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "讨论制作游戏成本，非频道历史中的塞尔达或黑神话。"
+  },
+  "BV1KvrqBJEbr": {
+    "title": "这donk(驴蹄)有力气",
+    "input_fingerprint": "dc84ec7f6a56aa0a0346df19570982f4ccabb19042318a85535bec896413fc7c",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1KxcozdEGX": {
+    "title": "当你不小心进入了黑乌龟...#国产#白虎",
+    "input_fingerprint": "c9ebe6ad066c1a038608584c80f7ad650ae4a1200c74e033cd6939361ee3fd11",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV1KyP8eFEF8": {
+    "title": "【全网最全】净罪作战最终阶段 各流派攻略战报",
+    "input_fingerprint": "ffa5fdec7877c78f50ebff64427a66fb3cf4992630dd71de39fbfc8cd3d733a5",
+    "game": "明日方舟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1L7fNBpE3y": {
+    "title": "初中生开发游戏，从最初到现在……注意！视频耗时5天制作！草稿内存达5.6G！内含大量游戏开发内容！",
+    "input_fingerprint": "c23a1f473e20467f0cd7903fb1ff2f7784a37de44709bd9ae9c6f10df548ceac",
+    "game": "天火行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_profile, creator_strict_history。"
+  },
+  "BV1L94y1y7RA": {
+    "title": "十大顶级边路的精彩对决",
+    "input_fingerprint": "90e312af8e10bf3b887b337bcb8b5b21a0e1351f338cef304273b65c0990f681",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1LG411k7P2": {
+    "title": "重返未来1999代肝代练当我的客户被我原神代肝66发一命的那一刻",
+    "input_fingerprint": "0b8de1d1e5b3a368076fab3693b88de6eee3a037871d613e8caef75ba3c93b24",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "标题具体事件是原神代肝66发一命，1999作为账号业务前缀。"
+  },
+  "BV1LJ411H7nr": {
+    "title": "【黑魂3】持盾癌与双王子",
+    "input_fingerprint": "ef8428a38170f6fd47a82d51bfb6f3a8cce28909e4eb1e53ae147020819b779c",
+    "game": "黑暗之魂3",
+    "confidence": "high",
+    "reason": "标题黑魂3、标签黑暗之魂3和双王子明确同作。"
+  },
+  "BV1LKG7zxEax": {
+    "title": "哈夫克安全总监竟化身扶贫主播！",
+    "input_fingerprint": "bb533e83172a7a83e0bded8b764385c9d17b404a73c7cd0051863007b68186c4",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1LZNhzkENS": {
+    "title": "卡提空战『角』，全程不落地，修仙者大战灵兽具象化了",
+    "input_fingerprint": "381a949a8a808d272c77864cbc79471bb51fd79dd7636e5a66e2449274fd0cde",
+    "game": "鸣潮",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1LfRvBwEkp": {
+    "title": "唉，很难说的一件事",
+    "input_fingerprint": "37ab2fd156a994b90ff9776228ddfddb0bd29136d55adafaac7de162b3900da2",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "吐槽群主与个人情绪的生活记录，无具体游戏主体。"
+  },
+  "BV1Lg411A7i4": {
+    "title": "【孤勇者xRNG】RNG各分部群像混剪丨谁说站在光里的才叫英雄",
+    "input_fingerprint": "a572504ee88c06ebd53ed192d3124dcccb1a04da1a55afbfe144473777a35065",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "RNG各分部群像混剪，不能只归其中一个分部游戏。"
+  },
+  "BV1Lq421A7oq": {
+    "title": "你永远可以相信黑大帅的审美",
+    "input_fingerprint": "7155bf5493a83383c27debd15f5dac5d65ac6d3d5c10ebf8a447f764c77e27fc",
+    "game": "崩坏星穹铁道",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history。"
+  },
+  "BV1LsoMBtEou": {
+    "title": "当你不小心进入了黑乌龟...",
+    "input_fingerprint": "dba012ea074e452f3d8e9c7d49767768076f42c94b0846a606971d3d6a605d45",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV1Lv4y1g78x": {
+    "title": "史前巨鳄称霸峡谷，盲僧天秀越水晶",
+    "input_fingerprint": "3b73dc0c7384c7931efb34682b866618534ff7d22a996541544e9c6fbc56d582",
+    "game": "英雄联盟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1LvaYznEFg": {
+    "title": "生成式AI做游戏？游戏很热门，怎么还赔本啊！",
+    "input_fingerprint": "d9722236b7ac3cfc276c3d76cef5ed76394c5ff1abb6118e2ba57698aa32de93",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "生成式AI开发游戏的商业风险讨论。"
+  },
+  "BV1M1jnzcEqG": {
+    "title": "AK只有90发备弹对于这个分段的玩家来说还是太少了。",
+    "input_fingerprint": "9fb27ed6980a81cf5e8790ccd750108c2d5bf5576c0d34369f5133b95e7390b0",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1M2ZTB7Ext": {
+    "title": "依旧钢门小课堂，臭贝贝们除夕快乐！",
+    "input_fingerprint": "0a2fefb5483ba4082bea33dc3307b0487140743f0b5aab0dd014751e7e829655",
+    "game": "无畏契约",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1M54y1d7s2": {
+    "title": "难言你等着！看我小猫咪战队怎么收拾你们！",
+    "input_fingerprint": "05e5f7c330b5335016db54d49e624b0666d5c0431885bde419c8e088f30ed001",
+    "game": "和平精英",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, tag。"
+  },
+  "BV1M7tGzqEpX": {
+    "title": "在瓦的残局里，技能和大招是你的底气与王牌，但在CS的残局中，失去的血量无法挽回，未知的点位无法探清，你所依靠的只有自己的枪法和意识，这是你个人能力舞台的展现时刻",
+    "input_fingerprint": "3b53f6aea68e97653ac294902d2dddc088cfcb10f42939287cf81aa63882a12d",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1M9AHzqEoE": {
+    "title": "【白鲨电子竞技俱乐部严正声明】",
+    "input_fingerprint": "cf45c4cd02de67eb06927e2b9535e08f639ec8aa4ab8a90de3cac09b61bf08ae",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history。"
+  },
+  "BV1MCoMBLEVf": {
+    "title": "自己手搓一个CS是怎样的体验？",
+    "input_fingerprint": "0b6bfddec4c8d5dae53ae430f2ee697429d0e147f32e9eb0ea46b7b1e30844db",
+    "game": "自制CS原型",
+    "confidence": "medium",
+    "reason": "标题手搓CS，描述虚幻初学时做的作品，属于自制原型而非舞立方或正式CS版本。"
+  },
+  "BV1MD4y187u6": {
+    "title": "你管这叫一小会儿？明明就是“亿”小会儿！！",
+    "input_fingerprint": "88c35c6445f8d0f759646e898a7fda4ca9740f595957321b398079cde374af7c",
+    "game": "饼干点点乐",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：description。"
+  },
+  "BV1MD4y1C7C5": {
+    "title": "同样被称为“国产之光”，为何区别对待《鬼谷八荒》和《太吾绘卷》",
+    "input_fingerprint": "909203d1656cedae909a9a03accf77869966cc6f6a2f34a82c8cea695bfdbd09",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "明确比较鬼谷八荒与太吾绘卷。"
+  },
+  "BV1MLsY6BEK2": {
+    "title": "什么是恶灵附身？",
+    "input_fingerprint": "032b6f80a8d629fed832cf42964638ebd89985aaf4d2fff2a1ebed094c37dc17",
+    "game": "恶灵附身",
+    "confidence": "high",
+    "reason": "标题和标签均明确恶灵附身。"
+  },
+  "BV1MN411V7tt": {
+    "title": "上单戚百草，看一眼就会爆炸",
+    "input_fingerprint": "9f2664f9b964cddc5b66e486b742f6a142e3ab40341f82a59f3a62950bc64d7a",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1MP41117uk": {
+    "title": "素裳青雀主c忘却之庭15层满星",
+    "input_fingerprint": "26341a4b8de2bd42180b49034e66ce0f810ea00a526cd0ae0e4ab4cc233864ec",
+    "game": "崩坏星穹铁道",
+    "confidence": "high",
+    "reason": "素裳、青雀、忘却之庭和星铁激励标签共同指向星铁。"
+  },
+  "BV1MW8w68EFQ": {
+    "title": "你游首个御剑飞行的剑仙做成这样？？？？？？？？？？？？？？？？？？？？？？？？做的太棒啦能长时间御剑飞行帅的一批，几十个动作模组8k120帧无ui电影级战斗画质",
+    "input_fingerprint": "182c16f8be453ee938fb48e51cd47768e4a1ae8142ea330142d05e178009e790",
+    "game": "鸣潮",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1MX4y1e7Fr": {
+    "title": "awa～",
+    "input_fingerprint": "bc70dff1ed122e6a54d8ff22fad1aa4ab5e988386cc97bc836a5d583e5182700",
+    "game": "非游戏内容",
+    "confidence": "medium",
+    "reason": "标题awa与简介祝福均为泛生活交流，缺少暗区具体证据。"
+  },
+  "BV1MakWYtE9k": {
+    "title": "判！若！两！人！magixx2024上海major的关键觉醒",
+    "input_fingerprint": "3453f00a244044bf73f86434ae1e4e0ac708484ef1cfc920a5cb959afd1994d4",
+    "game": "CS2",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1Mb411w7th": {
+    "title": "寅子欢乐秀每日一笑26：戒赌奇侠在行动！",
+    "input_fingerprint": "ae50ef78d7c63d2d61a3603359f99fb3f7a495795a616228c0529e37802f7335",
+    "game": "荒野大镖客",
+    "confidence": "high",
+    "reason": "本视频标签明确荒野大镖客，不能按当前频道名归原神。"
+  },
+  "BV1MdoUBbECN": {
+    "title": "小十二睡不醒前十天梯(排队速度越来越快了）2026.04.25",
+    "input_fingerprint": "17f542c61c0cef3668f023474de41cb29d1dbc5f1205efb973380d50efb4512a",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV1Me4y1o7W1": {
+    "title": "【TTlol手游】上单？辅助！虽然赢了但很难受的上单篇",
+    "input_fingerprint": "8041f0e18b7ff9b73ce51daf4443fd01a150e05e9ff722cd228a2be0d9202ebf",
+    "game": "英雄联盟",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1MxBzBpEgN": {
+    "title": "我的计算不会超过5秒",
+    "input_fingerprint": "8ab5b27ed08ce54c7e2f7e80d8c4a607a019e4cdec3c48cdc137f341540b2964",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1N1Nd6mEGf": {
+    "title": "我们的搜打撤游戏研发成功了！欢迎各位股东入股！",
+    "input_fingerprint": "68efcafff0f8273dfe9a3c9a22e18f8011ff3e8819ea7ef99f416b152d518855",
+    "game": "自研搜打撤项目（杰夫）",
+    "confidence": "medium",
+    "reason": "标题明确我们研发的搜打撤游戏，未公布正式名称；与三角洲竞品标签区分。"
+  },
+  "BV1N6421g7wy": {
+    "title": "当以下人物和怪物进入提瓦特",
+    "input_fingerprint": "a65547b71c38e4f5fb0df595a6c6df34481260efe600ca8fe7ae1de91051423b",
+    "game": "原神",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history, tag。"
+  },
+  "BV1NA411m72B": {
+    "title": "1w个胡桃号大放送，新人up入驻b站",
+    "input_fingerprint": "f9b627057a124ea08c8c4e6f0c81c04e381f99a728189bee46daad03eb2f73a9",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history, description。"
+  },
+  "BV1NH4LzBEtq": {
+    "title": "为什么有些游戏用了AI素材会被骂？",
+    "input_fingerprint": "7219469f8a9d8147c652d79d04f9911d6cf0f6f71aa2c5f87a8503cf2c08944f",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "AI素材与游戏发行的行业讨论。"
+  },
+  "BV1NTMd6sEz8": {
+    "title": "挑战101个指挥官密钥抽出渐变昵称！",
+    "input_fingerprint": "5dd0a4a1742211bb7a5b1854a8f5009331e077ea50d86568377a9dc876e8be9b",
+    "game": "三角洲行动",
+    "confidence": "medium",
+    "reason": "指挥官密钥和渐变昵称为视频自身关键线索，与频道和平精英名区分；近似归类。"
+  },
+  "BV1NV4y1q77J": {
+    "title": "朋友说不用剪就已经很好笑了",
+    "input_fingerprint": "8874ba51775cab6bb53568c5d19af6b6abb05f8ddb1d0d47b20edbea1f539d6b",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1NZE26REh7": {
+    "title": "幸运方块3选1挑战第三期！【一起来当区】",
+    "input_fingerprint": "b0391ed65364a221bd39d86f216d089b9171b843d53cef2795fdc05d8bfdbccb",
+    "game": "我的世界",
+    "confidence": "medium",
+    "reason": "标题幸运方块三选一挑战和标签我的世界共同支持MC挑战内容；和平精英是频道及推广标签。"
+  },
+  "BV1Nj411A7yu": {
+    "title": "基建视频分享：视听纯享版～多mod（最新棱镜、神话书说、建家党狂喜、能力勋章…）",
+    "input_fingerprint": "72abddae74110c6107532e0b8413d566ff3bb71234d9da5ea35272e013ef698f",
+    "game": "饥荒",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1Ns411K7GN": {
+    "title": "寅子欢乐秀每日一笑篇16：要煎饼果子吗？！",
+    "input_fingerprint": "0c22095d46e373a7ff685299c7d81f90cbe28a8f13cba1e7721d27b2e9239995",
+    "game": "UFC",
+    "confidence": "high",
+    "reason": "本视频标签明确UFC，非原神。"
+  },
+  "BV1Nt4y1B7G2": {
+    "title": "欢 迎 来 到 对 抗 路",
+    "input_fingerprint": "a6169b19a1f64b5c760732bf5b43ad95879991f5c503db32b30fa35f768b7373",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history。"
+  },
+  "BV1P64y1F7GJ": {
+    "title": "【CC–妹克】《像我这样的人》",
+    "input_fingerprint": "00e79253d911c1ea17ef1a5f68c0637c4c806bbdcabe39ce29c41396b0c84803",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "标题歌曲像我这样的人，标签唱歌音乐温柔，无游戏玩法。"
+  },
+  "BV1PDHJziEXi": {
+    "title": "一个补丁秒变《流放之路1Plus》？《流放之路2》0.3.1补丁介绍",
+    "input_fingerprint": "96bbe9d65e39a3a113a71dfd265434b6efeba1389e48e676e596cbec931e7139",
+    "game": "流放之路2",
+    "confidence": "high",
+    "reason": "本期为流放之路2的0.3.1补丁，流放之路1Plus只是标题比喻。"
+  },
+  "BV1PM411r7bh": {
+    "title": "“哟，长大了儿子👍”",
+    "input_fingerprint": "bf64d23c9fba5f054966d1d1c55d5e175ef4ce0796f349cc2094bad2d5ece12c",
+    "game": "人生重开模拟器",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history, description。"
+  },
+  "BV1PNGW63E6M": {
+    "title": "大声告诉我，我们是__!",
+    "input_fingerprint": "a50dcc31c640176c0bc70c9f8cf9b95e95cf80236a21d0d09592b4242de7f651",
+    "game": "英雄联盟",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1PTG26MECX": {
+    "title": "锐评【社群审查最新DLC】电视台主播的堕落",
+    "input_fingerprint": "d5ca98e3c8fdcfe8288a33c53d35f1cca8104ebd594c60572f903f45dfebcdf4",
+    "game": "社群审查",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：title。"
+  },
+  "BV1PV1TY7Eio": {
+    "title": "同时成为亿奥斯岛和王者峡谷最显眼的崽！",
+    "input_fingerprint": "3802cb7d4b26fb2505e721cd49d62420443dd8c54a9bcf8ff2c32da9220a4471",
+    "game": "宝可梦大集结",
+    "confidence": "high",
+    "reason": "官方频道与描述明确大集结联动活动，细分到大集结而非泛宝可梦。"
+  },
+  "BV1Pav7eBEGj": {
+    "title": "大辟谷今汐",
+    "input_fingerprint": "c2db02b867bba76759fa4e7782d7ede055675950a024d57c417af1d6eb129e49",
+    "game": "鸣潮",
+    "confidence": "high",
+    "reason": "角色今汐、鸣潮创作标签均支持鸣潮；空洞骑士为账号名。"
+  },
+  "BV1Pr421t72D": {
+    "title": "解说小楼拳打09，09接下打反手",
+    "input_fingerprint": "9d1068f4cd16637b5b30852d322f6144a107787881d479eaf156191738b028dd",
+    "game": "DOTA2",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_profile, creator_strict_history, tag。"
+  },
+  "BV1Q7N46VEs5": {
+    "title": "【赵香炉无畏契约】最新视频上线，求关注！",
+    "input_fingerprint": "6ad9d7ebf5e5306bb4ab7ab473e2ba637ce977cf2cbf0fa2dc968e9cf607e5ca",
+    "game": "无畏契约",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history, tag。"
+  },
+  "BV1QE411q7WC": {
+    "title": "弘历卡牌【繁花似锦】剧情|后宫秘史|后宫宛如传|爱江山更爱美人|我在大清玩暖暖|陈婉君|弘历",
+    "input_fingerprint": "5a120c43f09d0f90def07d599e14c996c0b29ffd15203173a0413ba7ac463922",
+    "game": "爱江山更爱美人",
+    "confidence": "high",
+    "reason": "描述明确同一游戏有多个名字，统一爱江山更爱美人。"
+  },
+  "BV1QNPqzEEHd": {
+    "title": "弥弗最好看",
+    "input_fingerprint": "490b3e813fe0ad94a18a4f0c963731defe72a5c6af8de7100a0617141b1424e7",
+    "game": "明日方舟终末地",
+    "confidence": "high",
+    "reason": "角色弥弗、终末地公测和应援标签一致。"
+  },
+  "BV1QPFYzoEEy": {
+    "title": "火舞大逆风1带4全局小剪辑",
+    "input_fingerprint": "5bef800920f6dfa61c14828ef16bcc3d11f2685868093563dc9773975c1d0ce7",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1QZpo6uEBw": {
+    "title": "我用纯物理做了个排球游戏 （支持联机哦~！）",
+    "input_fingerprint": "93cf0cfd33e7e56efeceb5c4c9d79a63f26b6743ce28663238239392d558ad46",
+    "game": "物理排球",
+    "confidence": "high",
+    "reason": "同一作者的物理排球开发系列，标题直接说明物理排球。"
+  },
+  "BV1QdN16FEJy": {
+    "title": "榴弹真的倒下了吗？",
+    "input_fingerprint": "a1dc8473edbf732d553fa84848ef415b7247a133d751bef1972233fe99e15aeb",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1QgsG6nE4Z": {
+    "title": "孩子们，是我最喜欢的凹凸曼。",
+    "input_fingerprint": "9dc74f61ecd1de3cbef2ca103eca7606ad151c567b7b97d997b4fc6ac1ad477a",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "奥特曼、迪迦和童年剪辑，无游戏内容证据。"
+  },
+  "BV1QziUB2EcL": {
+    "title": "doinb练习卡尔！从入门到放弃！",
+    "input_fingerprint": "76e12674b6294108125bb212f57dc4cb0315da44a93ebfa252a22b392808211a",
+    "game": "DOTA2",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_profile, creator_strict_history, tag。"
+  },
+  "BV1R3YszoEvY": {
+    "title": "田园风小造景教学",
+    "input_fingerprint": "7b20cde8388ad9abca786f5c610a57104e670392744ac8497fc7394c755326ba",
+    "game": "饥荒",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1R7f6YfEvX": {
+    "title": "B站不要引石了😭",
+    "input_fingerprint": "83f9e4f72ea794f56ae79f5fefc098005f852560fabf324cc638ed6f579fa8ba",
+    "game": "非游戏内容",
+    "confidence": "medium",
+    "reason": "标题讨论B站引流原石，属于平台吐槽，不能据账号名归泰拉瑞亚。"
+  },
+  "BV1REVzzSE7X": {
+    "title": "小锤亚服高分残局思路教学",
+    "input_fingerprint": "47d64f9a291f635e85153de3b292cbd429e54d217ec99d058dbed61d784b9296",
+    "game": "守望先锋",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history, description, tag, title。"
+  },
+  "BV1RbANeuEVW": {
+    "title": "曼波游龙挑战就是这么简单",
+    "input_fingerprint": "72fbf4bbaf4add670ef9f4737fb35b5037182ee84aadae47595aaf1b35097dae",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1Rdsz6eEKb": {
+    "title": "slotbound 转运军团安装教程",
+    "input_fingerprint": "dbc7c8641f43fffc06ed9f097a71db9dd9107836b4ed7114534cf2170881dce6",
+    "game": "Slotbound 转运军团",
+    "confidence": "high",
+    "reason": "标题直接给出Slotbound转运军团安装教程。"
+  },
+  "BV1Re4y1W7qU": {
+    "title": "五个任务的隐藏后续，早看早做完",
+    "input_fingerprint": "a9eb4b49a832150fe3e1bb2939f5ba4257425a5618c596a84ecba6a6f5571604",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1Rg2FBBEXh": {
+    "title": "绿龙为什么会输蒙古的罪魁祸首找到了zweih(7-13)的第一视角刨析版",
+    "input_fingerprint": "7f5e1c156549a90add874111b5b5b937ce8f2352f370795672ce7fba5b3f7534",
+    "game": "CS2",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1Ri4y1q7b2": {
+    "title": "韩国黑神话？Project V新游戏cg演示，由【潜水员戴夫】工作室打造魂类最新动作游戏。24年新游戏推荐",
+    "input_fingerprint": "37be438552869c2a80e2fdb103617e0cc7933a0a0dc1bd95a9235dfbb42eb184",
+    "game": "Project V",
+    "confidence": "high",
+    "reason": "标题与标签点明Project V新游戏CG，黑神话、潜水员戴夫仅作类比和工作室背景。"
+  },
+  "BV1Rs3hzdETM": {
+    "title": "欧气满满",
+    "input_fingerprint": "d29dfe0a1f21ff1a9bd04647d069fa91d8702dfad8d75f6e3f7913c41729b576",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1RsamzWEvr": {
+    "title": "webtoon超详细下载+正确注册+实时汉化教程!",
+    "input_fingerprint": "90ccfe96d0833f91d6d234c15317bf30c6249e3850a3cd2c18ce318ca9e5be78",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "Webtoon漫画软件下载汉化教程，非怪物猎人游戏。"
+  },
+  "BV1RyAWznEzi": {
+    "title": "这是一种濒临灭绝的植物？",
+    "input_fingerprint": "005b3caedfa70a2ceee9e8579f5c5ee4b4ec8c128c30ce8abeb987535cdd1851",
+    "game": "饥荒",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_profile, tag。"
+  },
+  "BV1S6QnBTEyN": {
+    "title": "花合斗销冠来了",
+    "input_fingerprint": "d62607ef196865ec6685a216a3e75ad9ec69029b1f3b142b760de5dc99c96802",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1SGRsBXEun": {
+    "title": "老农民的日常",
+    "input_fingerprint": "73f49242c0e19d4cb012ea7471386e15d9e337d84d06566978d8e9c8c4b0da05",
+    "game": "饥荒",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history, tag。"
+  },
+  "BV1SM411F7r9": {
+    "title": "【元气健身】自从用了这健身软件，身体是一天不如一天了",
+    "input_fingerprint": "4b66329c102ab4e6d4ba887ace3ae7d8a48c35fd9805ca78887c58f73deeddf7",
+    "game": "元气健身",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：title。"
+  },
+  "BV1SU4y1A7fy": {
+    "title": "进可攻，退可守，想秀翻全场的上单玩家们看这一期就够了！",
+    "input_fingerprint": "8642d55956c491ff5860ee0e44139bd49bf0fc95c9a8a956c701f27cdc71cd8f",
+    "game": "英雄联盟",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1SW4y1Q7bJ": {
+    "title": "数字方块逐渐变傻（当你不会玩暗区）",
+    "input_fingerprint": "8b3849b55e4ddd8215ef3e7cd5491b440b80b8091037e68351c0509d5e44b384",
+    "game": "暗区突围",
+    "confidence": "medium",
+    "reason": "标题当你不会玩暗区、标签暗区指向该作，数字方块为表达形式。"
+  },
+  "BV1Sf6zYTExd": {
+    "title": "人机抓紧把你的狗屎删了",
+    "input_fingerprint": "5993c7aeae74da92c7371eaa8c68c18acc3bb0a35574991123641f35e7c64346",
+    "game": "非游戏内容",
+    "confidence": "medium",
+    "reason": "标题要求删内容、娱乐人机标签属于网络吐槽，不能按账号名确定游戏。"
+  },
+  "BV1SmqpBMED7": {
+    "title": "为什么这么多人玩沙2？",
+    "input_fingerprint": "8e5eca3cd8d82b6145aba27ab10125aefc3c90eb63f060490268534e2a70dcfb",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1SojMzPED5": {
+    "title": "航天基地没有懦夫！",
+    "input_fingerprint": "3edb0c192ede8778d6361253e6bbec5c6a218cb1a1f1e3e0d1c5a086e430bb84",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history。"
+  },
+  "BV1SxgkeHETh": {
+    "title": "差分宇宙事件-谢债发行机（正面事件）",
+    "input_fingerprint": "90bcb72d486d662419959b1588f32446a8bbed0602e908f0919db08e004b7201",
+    "game": "崩坏星穹铁道",
+    "confidence": "high",
+    "reason": "差分宇宙、模拟宇宙和2.3星铁激励标签明确。"
+  },
+  "BV1T34y1X7BV": {
+    "title": "你为什么总是在打斗中想震刀却震不出来，快来学习",
+    "input_fingerprint": "ac5ed5963bcd4b293a80d33839bb0c6a53ad43439bd7a384d3cb28816985a7ed",
+    "game": "永劫无间",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1T7421T7dv": {
+    "title": "能否成为你心里的盲僧操作天花板?",
+    "input_fingerprint": "29a2617372262b785b688158b5802e0c22fb97c12fac962255cf95bb01d39bc9",
+    "game": "英雄联盟",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1T83qeME7a": {
+    "title": "差分宇宙事件-余清涂（选项1-2）",
+    "input_fingerprint": "6db9449d1ea86880deb3424da7721522cb4a4516b97cb8ff512d40c73edeb97e",
+    "game": "崩坏星穹铁道",
+    "confidence": "high",
+    "reason": "差分宇宙余清涂事件和星铁2.3激励标签明确。"
+  },
+  "BV1T94y1E7mY": {
+    "title": "季莹莹：嫂子开门啊，我真是我哥",
+    "input_fingerprint": "36dec1bde542b10b71bf43be199b6a5e95c174418bbfb8a6796ca8926704b96b",
+    "game": "永劫无间",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_profile, creator_strict_history, tag。"
+  },
+  "BV1TA4rz2E49": {
+    "title": "来！",
+    "input_fingerprint": "64db8735223cf785f09b6f2be41de2ddf5910d5bcbca3c0ce6493198a8c770da",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1TEaW6cEx3": {
+    "title": "初中生独立游戏开发-AI建模建模多次生成组合而成，自己渲染和优化材质和拆分和优化整体，持续制作中，CG过一过就出炉了，只不过最近学业繁重",
+    "input_fingerprint": "fa648cc5e7fbc28772cb9de4aae61d598a0fb5bfce6cd9492881b99d319fc4cc",
+    "game": "天火行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_profile, creator_strict_history。"
+  },
+  "BV1THtPepEyQ": {
+    "title": "专业发行告诉你steam游戏发售要多少愿望单，商店页发布到发售应该多久",
+    "input_fingerprint": "27e7e07162ddb67606d33ac896c113189fffbdeff4b54d7e13153ddc0bb83430",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "Steam愿望单与商店发行时机教程。"
+  },
+  "BV1TJbt6NEZZ": {
+    "title": "《哑巴劝架》",
+    "input_fingerprint": "8e805f1f672fe39b7f29b51dd95bf001ac26ab13c8942d1f00cf59dbf2a011bf",
+    "game": "Bombanana",
+    "confidence": "high",
+    "reason": "标签bombanana与Steam游戏实况，不能由第五人格频道名覆盖。"
+  },
+  "BV1TK4y1J7kU": {
+    "title": "月底最后一把巅峰赛撞车国服＋职业，争夺国标之战是否能成功？",
+    "input_fingerprint": "61b9b2aa3cdfcfccd3c7870eff24909190e8ebce57c27bca72777d821d0b598d",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1TQ4y187vy": {
+    "title": "《因为太怕痛所以全点了防御》",
+    "input_fingerprint": "eeb2354965c4da279c9395af75db4593cf9332ddd4682d52ecbdb3f4e9f573cd",
+    "game": "崩坏星穹铁道",
+    "confidence": "medium",
+    "reason": "封面为星铁回合制战斗与伤害数字；绯色回响激励标签不是实际游戏主体。"
+  },
+  "BV1TVVs6mEPd": {
+    "title": "远坂凛让士郎投影了两垫子",
+    "input_fingerprint": "2e420d6fc0179ba6977e972f730976ff377bc8739ecc4073b7291eb2cfd19101",
+    "game": "崩坏星穹铁道",
+    "confidence": "high",
+    "reason": "封面明确星穹铁道×Fate联动标志与远坂凛角色，属于星铁联动二创。"
+  },
+  "BV1Tm4y1c7MT": {
+    "title": "断裂英雄剑新的去处。",
+    "input_fingerprint": "c32896a782db33a671428dcaf5a426842ee24f77654d358e066e20c1cf76371c",
+    "game": "泰拉瑞亚",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1U7sG61ExU": {
+    "title": "知君志不小，一举凌鸿鹄。BLG加油！",
+    "input_fingerprint": "d574c749dade28fe62c77a3d07912f0579f382f0f0454b0a292bd4bfe6bd7a03",
+    "game": "英雄联盟",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history。"
+  },
+  "BV1UE4m1R753": {
+    "title": "新手见人就蹲，影响你炸鱼体验了？",
+    "input_fingerprint": "bbcfb9789287a773850d46dabbd142a0f1e34353f26039b10025fdc34991e769",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1UT4y1X7KA": {
+    "title": "细谈明日方舟与原神二者完全不同的抽卡模式到底是由于什么引起的",
+    "input_fingerprint": "aac6648685dd9239fbedd577660adc58daec7148d4972f9c86a2c6c8a0ad8ebe",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "标题明确讨论明日方舟与原神两种抽卡模式。"
+  },
+  "BV1UU2BY2EAs": {
+    "title": "关于我不到一年怎么攒1100多抽的",
+    "input_fingerprint": "5761761ec48b941a7b6f0d7f32d674014b50f834f656e395224025554f6423e0",
+    "game": "原神",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_strict_history。"
+  },
+  "BV1UX9JY2EDf": {
+    "title": "顿悟小片——近快远慢",
+    "input_fingerprint": "95c95bac8402e432da4c227662f8be7a7abe5ba4f2239d888a3d9e3c4c3076f7",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1UY411o7gV": {
+    "title": "炉石小主播失业心声，我已经死型了",
+    "input_fingerprint": "70996a44cfb438a0a7641751f3ceee350dceede1edb90ceacae033d8dc187df3",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1UdfbBCEd2": {
+    "title": "想混乱盛行想疯了，发了这个",
+    "input_fingerprint": "51be50c03a276ca62a74f41b3fc45f57057ef2e12467672e4d58285435b6ef58",
+    "game": "Friday Night Funkin",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_profile, creator_strict_history。"
+  },
+  "BV1Ue411d7cp": {
+    "title": "让Q区1700分的玩家指挥我打V区2100分，有东西但不多",
+    "input_fingerprint": "c784d737cdc59eddf0364bac36b935ec9890b09eff2bde8f0564425a25b36eef",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1UgHd6bEqG": {
+    "title": "众神归位! 机械迷城正统续作《机械迷城2（Machinarium）》首支预告片观看反应【附预告片合集】",
+    "input_fingerprint": "2d988a3a416f0c786dff44619636d199d4080176cb3ea7acf27d990bdb9318c0",
+    "game": "机械迷城2",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：description, title。"
+  },
+  "BV1UqgF6VEbT": {
+    "title": "【赛车游戏】GTA6实机演示-R星",
+    "input_fingerprint": "a2b68b130f4c4bb16356c5b21ff299e0b3ae18a8482ef26a135f99ee6b7d6b81",
+    "game": "GTA6",
+    "confidence": "high",
+    "reason": "标题与标签均为GTA6实机演示，按其声明的主题归类，不核实视频真实性。"
+  },
+  "BV1Ut421J7E4": {
+    "title": "“更像职业的一集2.0”",
+    "input_fingerprint": "09d6b0ae71998851ac4d612173f8492397f56118247255bc16c9c063daf69fb5",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1Ut4y1j7p1": {
+    "title": "【CC-妹克】ob汪总的小视频",
+    "input_fingerprint": "52135fd20ba8a42f18a3ccfce5c55bb4aaca1c3d8418b408b3b7709be20ee205",
+    "game": "第五人格",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1VAameFExn": {
+    "title": "打麻将",
+    "input_fingerprint": "c2660856b6ed8792aef0cac464ad0c7bada42a59920c607d0a74f9dfa933e07a",
+    "game": "麻将",
+    "confidence": "high",
+    "reason": "标题打麻将，标签麻将和桌游棋牌，不是植物大战僵尸。"
+  },
+  "BV1VE411877v": {
+    "title": "【剧情27-1】【剧情27-2】后宫秘史|后宫宛如传|爱江山更爱美人|我在大清玩暖暖|陈婉君",
+    "input_fingerprint": "a0bc98d4f919260b063a5a87e2cf67c54b9c0bc1b5a3e25e2bb054f96e8d623e",
+    "game": "爱江山更爱美人",
+    "confidence": "medium",
+    "reason": "同作者同剧情系列，多名称按同账号明确的同作别名统一。"
+  },
+  "BV1VF411c7aN": {
+    "title": "青钢影四杀取水晶，纯法拉克丝MVP",
+    "input_fingerprint": "a8eca25aaac0c3569090fe137d95d370542b9e02ce82083344f209d9f9aa53b6",
+    "game": "英雄联盟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1VFkcBhExJ": {
+    "title": "1.15",
+    "input_fingerprint": "a6ac68642cf3577d605b77e4c1f50c0a5e9eb03b5a824cc74d731a7245e14a82",
+    "game": "鸣潮",
+    "confidence": "medium",
+    "reason": "唯一视频游戏线索为鸣潮创作激励，账号名空洞骑士不覆盖本期线索。"
+  },
+  "BV1VL41197Nf": {
+    "title": "中行电竞卡 刷新天命圈!",
+    "input_fingerprint": "5fe07750edd6c7b3776663e78eb7c2b1b9d05d7b69265edc12506f80e24a6250",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "中国银行电竞卡商业宣传，不属于具体游戏玩法。"
+  },
+  "BV1VLrZBXE7A": {
+    "title": "一把游戏涵盖S42火舞所需要的知识点",
+    "input_fingerprint": "037061c6263a7ba28faae63001e67c2d65393657f84d95d97ae3452be46572f9",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1VPdaYdEko": {
+    "title": "关于小锤的五个干货小技巧",
+    "input_fingerprint": "dbd0a36afc41108b350f8dda046d9fdb975283b5c81d98fd226d5c7f25efd41d",
+    "game": "守望先锋",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history, description, tag, title。"
+  },
+  "BV1VV4aeBEH4": {
+    "title": "众所周知，沙二道具开发程度仅有1%！职业比赛总有你不知道的道具！",
+    "input_fingerprint": "993229d833a82fdeba881f6a5cdab3e2acc3dd8a78cbec0f61ae2690efe9ec44",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1VqQxYNEza": {
+    "title": "原神代肝价格表，崩坏星穹铁道代肝价格表，绝区零代肝价格表，鸣潮代肝价格表，三服都接，全程直播",
+    "input_fingerprint": "ed53a8437fdffda3a0429d3deea3ca797c9aeaad358a43aacd4c31a7f790bb01",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "并列四款游戏的代肝价格表，无唯一主体。"
+  },
+  "BV1Vt4y1J7Cf": {
+    "title": "不就一破炉石吗",
+    "input_fingerprint": "6336ec359b31cef1ff6b6d2b3ba9e10ac0ca97f5853db81723a62581e656ed02",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1WM4y1d7av": {
+    "title": "⚡海市蜃楼多像个童话⚡",
+    "input_fingerprint": "8eb44591308c8a41d88d89dc7610152cd907459c2f62c4828b7d9d82d511a84b",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "标签火影忍者、面麻与海市蜃楼，属于动画二创而非炉石。"
+  },
+  "BV1WRcZzREq3": {
+    "title": "云顶之弈四款手游亲儿子有什么区别？金铲铲不够正统，PBE美测服下载登录教程！",
+    "input_fingerprint": "67505d80097cf22d6708b150462ccd531bbfc731f2490cb2c15c8febd9f2abf2",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "比较四款云顶相关手游，不能仅当作单个客户端。"
+  },
+  "BV1WS4y147ec": {
+    "title": "有老六！",
+    "input_fingerprint": "a53b15eed1227249c95eac89ffebe6a3d6be4e667f66780c47af3b58874a5c93",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1WWqNYpE76": {
+    "title": "《流放之路2》购买，注册，下载，及游戏对比！到底值不值得入坑！",
+    "input_fingerprint": "743321fffee60396661b72724571a356fa792bfebec2cc1aae8a1611fecf585d",
+    "game": "流放之路2",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history, tag, title。"
+  },
+  "BV1WY411s7i4": {
+    "title": "牵丘戏（丘丘摇戏腔版）",
+    "input_fingerprint": "4911b6753aafdad9483c1d84bc431eea57510e3c54e105e9daaf49177c8ea0ea",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_strict_history。"
+  },
+  "BV1WY66BWEdt": {
+    "title": "[少女与学院城]挑战模式\"卡梅尔之星\"朱丽叶禁时停禁弹反无伤",
+    "input_fingerprint": "139df98a746ff8da0afb41c97702ebe50f6991ebd585261ed50af57efb1bae3c",
+    "game": "少女与学院城",
+    "confidence": "high",
+    "reason": "标题与标签明确少女与学院城及其Boss挑战。"
+  },
+  "BV1Wb4y1M7Nn": {
+    "title": "《 熊 熊 校 园 6.0 》",
+    "input_fingerprint": "be9548b3ad9d71568b3d2693ce88307560d501d109a159142c234a1093e1f382",
+    "game": "我的世界",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1Wf4X6oEcn": {
+    "title": "炉石鬼火看两边战队联赛2026.08.30",
+    "input_fingerprint": "20af465686c225bfa7bc2bf227a6944748dcef1273872f4ed72284b8d3695b7b",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV1Wk4y1U7Mb": {
+    "title": "屏障生存？！捕捉精灵才能扩大生存范围！抓火焰龙神！！！",
+    "input_fingerprint": "74df7513802596b1270e814d626ba259809b6fb08d880d711252ef767dcf7a27",
+    "game": "我的世界",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, creator_tag, tag。"
+  },
+  "BV1WoCbYzErL": {
+    "title": "【Crimson Capes】",
+    "input_fingerprint": "06f05e9d81aa185798d4e0d65c73f81522fa6d44da8ade78375dcacc77194961",
+    "game": "Crimson Capes",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：title。"
+  },
+  "BV1Wr5szaEvq": {
+    "title": "是谁杀了甜瓜人？ 中难度",
+    "input_fingerprint": "4ee95066a4d38c2ef237e5172d9b23a4bb41300b687c7518f1456cc3c69d81ed",
+    "game": "甜瓜游乐场",
+    "confidence": "low",
+    "reason": "标题甜瓜人、描述甜瓜知识支持甜瓜游乐场题材，未给具体版本。"
+  },
+  "BV1X34y1e7KU": {
+    "title": "【独立游戏速递】递归套娃推箱子《帕特里克的无穷箱子奇遇》(Patrick's Parabox)",
+    "input_fingerprint": "21e5f12d0eb9d7d68c2a4dad812e9c9d5a984f7009d8302ae162e5ab5df7ec33",
+    "game": "帕特里克的无穷箱子奇遇",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：title。"
+  },
+  "BV1X741187EJ": {
+    "title": "【黑魂3】当你放弃罐头选择当法师",
+    "input_fingerprint": "13a6bc217ef875baa2a40296ada240829d5ee88e4bc5e35a701bbd2fd0d44ecd",
+    "game": "黑暗之魂3",
+    "confidence": "high",
+    "reason": "标题黑魂3与标签黑暗之魂3均明确。"
+  },
+  "BV1XAJizRE1D": {
+    "title": "奶龙们喜欢什么520礼物？",
+    "input_fingerprint": "1efc08f60c5fbca20bfd80a98fc862cc88f023bac6354baa3a3fef800344c66e",
+    "game": "非游戏内容",
+    "confidence": "medium",
+    "reason": "标题520礼物、学习生活记录，没有具体对局线索。"
+  },
+  "BV1XG411D7UT": {
+    "title": "匹配机制有bug",
+    "input_fingerprint": "f0358e8714118c97b2e7eac32c3499e9ef996b15628a9bb1580837df5e7f98ab",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1XH4y1X7TU": {
+    "title": "梦回s1",
+    "input_fingerprint": "85812d8080ad7d03117d94527fd444c161f6a477388f51791f68cbf517688e1c",
+    "game": "暗区突围",
+    "confidence": "medium",
+    "reason": "视频自身暗区锦鲤与S1标签支持暗区，不能按已改名的频道确定三角洲。"
+  },
+  "BV1XHr6YLEJU": {
+    "title": "米哈游，你是不是觉得你设计出来的东西很可爱？",
+    "input_fingerprint": "e62c539152ca4ea5a12b41727e23e61a731ae4aa0af4cd63c3790cc45aa2825b",
+    "game": "绝区零",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, campaign_tag, creator_strict_history。"
+  },
+  "BV1XJ41187qb": {
+    "title": "阿里衮卡牌【烛影朦胧】剧情|后宫秘史|后宫宛如传|人生若只如初见|爱江山更爱美人|我在大清玩暖暖|陈婉君|阿里衮",
+    "input_fingerprint": "fef073722687beaf765aac74b2835b067eb2af0406dfb40795f6255adb963aea",
+    "game": "爱江山更爱美人",
+    "confidence": "high",
+    "reason": "描述明确同作多名，统一别名。"
+  },
+  "BV1XW411W7ic": {
+    "title": "太想买了！Switch版《太鼓达人》宣传视频公开，支持体感操作，可多人游戏！",
+    "input_fingerprint": "e2c197b6fbacf0a08fbae0e0c6d9e3c0ce00f54882fb3fddc7872e1939470bda",
+    "game": "太鼓达人",
+    "confidence": "high",
+    "reason": "标题、标签和描述相关游戏均明确太鼓达人。"
+  },
+  "BV1XY411L7Lb": {
+    "title": "【steam推荐】2022年最值得期待的5款\"沙盒+僵尸生存\"类游戏！",
+    "input_fingerprint": "1eb54359f094552239b1c629ed333e0d314dcc3cb670a61d6b14331532821b03",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "标题五款沙盒僵尸生存游戏，简介逐一列出多款作品。"
+  },
+  "BV1Xe3kzJEJp": {
+    "title": "地铁的苏尔南宝箱，最多能开出多少克？",
+    "input_fingerprint": "03bdd7b3e6e0b93c54e7f6229dcdd5bc2dbeafba64012953ec76383ac2a00b56",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1Xe411C7Yq": {
+    "title": "TheShy断开连接",
+    "input_fingerprint": "8034e1b921e796bc4aad6b3d647dd7d3a8214aba2151baadf2770569dea6d961",
+    "game": "英雄联盟",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1XxtYeGEcC": {
+    "title": "夸张一点儿说，这游戏堪称赛博仙人跳，简直就是把好人骗进去鲨啊~",
+    "input_fingerprint": "dd5e15150771ca74f267fdfa84f2409a2c64c95828de10c70a4ed236c714fbbd",
+    "game": "无尽冬日",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：tag。"
+  },
+  "BV1Y84y127dW": {
+    "title": "没有积分打不了挑战者杯的西安WE",
+    "input_fingerprint": "9fe4b7717e03ec2d288e3e4f156a447bd4a8ac8358506fac92b7236e63f12fdd",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1Y8QrBvETH": {
+    "title": "NBA 2K26游戏  亲测有效 全网首发 （附地址），最新游戏版本",
+    "input_fingerprint": "23e75a33fb65f8a034a61bc10170993a207d6af2547880d04851fa50dd69f3f9",
+    "game": "NBA 2K26",
+    "confidence": "high",
+    "reason": "标题和标签明确NBA 2K26，频道名怪物猎人无关。"
+  },
+  "BV1YB4y1D74Q": {
+    "title": "【和平科技大学】最强身法急停步！",
+    "input_fingerprint": "a45e36ade5efbc95718471155a916c0660a922aaa1db8b3e0e660a5960204d1d",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1YBK36BERn": {
+    "title": "当我可以发战力后",
+    "input_fingerprint": "26f0b24eef4f60fc61a4ddb6ac53a8d6c7752577113b329cd24de187aa00cd63",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1YCVP6iEpB": {
+    "title": "hs天选之人测试2026.05.26",
+    "input_fingerprint": "686271f62200a7888a7728dddcb7d88beac87c7a183dc90ca6516e8c65dbbac3",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV1YK411t7B7": {
+    "title": "【游戏实现教程】01 从想法到游戏，中间差几步？",
+    "input_fingerprint": "f7665a73fd05ec7cd07c194bff2c7a548d2000410b18675d630db04e1d47bf08",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "编程和游戏实现教程；逐鹿战棋为固定支持链接。"
+  },
+  "BV1YLrPYCEi5": {
+    "title": "能绷住的是这个👍🏻",
+    "input_fingerprint": "ab3289033dd5dbc0d0ee0b5e0ba8748f9763676760dcd1eae029c1e97d3d94dd",
+    "game": "崩坏星穹铁道",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1YWDgB5EAK": {
+    "title": "这是一个善于伪装的英雄？",
+    "input_fingerprint": "4eed58bd5b9c8ba82adac0370497ccb69d78113cd130d798779bd61e7bc8fff8",
+    "game": "饥荒",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, tag。"
+  },
+  "BV1YX4y1i7rf": {
+    "title": "我就说去米哈游漫展抽卡必歪吧！",
+    "input_fingerprint": "a2d54f44cb89ee1d67c10fed6d9f810f089f97ff068bb4a2d11f3708ef3a27fe",
+    "game": "多游戏综合",
+    "confidence": "medium",
+    "reason": "米哈游综合漫展抽卡，不指定单个游戏。"
+  },
+  "BV1YY411w7Qq": {
+    "title": "【2022 WRL1 RNG-HIGHLIGHTS】  EP08：RNG VS EDG",
+    "input_fingerprint": "32b55c630667d882c8e32fe0aea30c7e60b55812206826d89becfa8184741c3f",
+    "game": "英雄联盟",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1Yi4y1N7rX": {
+    "title": "兄弟们，如果我后面没更新了，要永远记得我..",
+    "input_fingerprint": "01d8f3c0a4f2559a3bb223b6f7382490b9de3218e91f261e23ca5651fc1495dd",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1Z4vkBqE1c": {
+    "title": "[绯色修仙录】一个让我成为小丑的游戏",
+    "input_fingerprint": "bdacd60b8092202c73306e86c998ae0282d56b2650b1b4da32c5f6290dd32d95",
+    "game": "绯色修仙录",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：title。"
+  },
+  "BV1Z54y167jm": {
+    "title": "【CC-妹克】冠军之夜 唱歌部分",
+    "input_fingerprint": "ff65d949ca31b0a2ad2cd93edb3c01fc0161c3a5f0cd50dc37d40f6380bd58f1",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "冠军之夜唱歌部分，音乐表演而非第五人格对局。"
+  },
+  "BV1ZF8VzREMJ": {
+    "title": "绿龙新人向大哥donk展现了一波深厚宫力",
+    "input_fingerprint": "21f859c3c0fc4bab5dc25380bdea37739651726db8bfe32ca899a3577f7c87b4",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1ZHMUe9EzL": {
+    "title": "全面战争三国！解锁存档！联机教程+原声音乐+官方高清壁纸+各首领人物立绘合集包！",
+    "input_fingerprint": "8bdc99452f1993ac8f47809b731f513a68ae188a0ddfde92f62f72f01ca7ce5e",
+    "game": "全面战争三国",
+    "confidence": "high",
+    "reason": "标题、标签与描述均明确全面战争三国。"
+  },
+  "BV1ZKWvzBEis": {
+    "title": "三费小场面，钟表假人战",
+    "input_fingerprint": "eeb8bf18edb13fc5a5abec2fdb232f8d4bd08d01d3a3acf6ddd19f021ca4209c",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1ZL4y1p7m8": {
+    "title": "我只是恰巧连续拿了五个单杀而已!",
+    "input_fingerprint": "b89d140c4c172d3f1c7d0b331b9dfcba30de9cff8f21619279a5e1f6b2961f95",
+    "game": "英雄联盟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, tag。"
+  },
+  "BV1ZNNBzwEVD": {
+    "title": "【存蓝】最新视频来袭，快来看看吧！",
+    "input_fingerprint": "ab62dd5f6c1f4d967772cb8172286ed2adb90982e562b9c5f4cfd354106ccb07",
+    "game": "传说之下",
+    "confidence": "medium",
+    "reason": "绘画标签SANS支持Undertale角色二创，泰拉瑞亚仅为作者名。"
+  },
+  "BV1ZR4y1z7tQ": {
+    "title": "元歌前期对线细节教学",
+    "input_fingerprint": "d2586a0152820dd86dd5e0b039a3969b9de88ea53bfe7691402493d0b955b442",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1ZikLYQEeH": {
+    "title": "这个视频名为绝望！带入银河战舰的视角，感受魔童donk的威慑！donk2024上海major决赛高光！",
+    "input_fingerprint": "44dc5ffdc00dee4667740eaf600d6ae67b426d75e64f0575354b7a8cf4414723",
+    "game": "CS2",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1Zk8e6iEEz": {
+    "title": "【Spirit】我们早已习惯作为反派登场，嘘声再大一点根本听不见！",
+    "input_fingerprint": "ac8165beb3ec70c654c6005d78613bc338bbf7af078544f1325a5451308b164e",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1Zy421B76j": {
+    "title": "“最混乱的一集”",
+    "input_fingerprint": "a041db194a3d1a02a903c9022045d40e2df63e6b4aee3ea00545161fd86cc2ce",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1a5411x7W2": {
+    "title": "画质助手",
+    "input_fingerprint": "73103cc8fce03aa34a4360858fc64b7eade71c0e22b4f22d23de2df7d099ce94",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history。"
+  },
+  "BV1a6421f7T8": {
+    "title": "独立开发者别做联机游戏！",
+    "input_fingerprint": "e80f83e72d7df911207a3b381093a6b0d2dda1e76cabe8b6ec46df49643c0bab",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "独立开发联机游戏的发行建议。"
+  },
+  "BV1aA6uBCEhe": {
+    "title": "太阳基因/Solargene修改器:征服太阳系,无限资源与完美生存重塑你的太空工业帝国",
+    "input_fingerprint": "475f9853b1a4ec73c5ba1e20e27312a85251c266cbf3a81ccc8a4cb557a65ff7",
+    "game": "太阳基因",
+    "confidence": "high",
+    "reason": "标题和标签明确Solargene太阳基因修改器。"
+  },
+  "BV1aF411M7Y8": {
+    "title": "【独立游戏速递】谐星术士念错咒《救命我放错技能了》(Help, I Cast the Wrong Spell)",
+    "input_fingerprint": "c5df45073b63af87bd911daba948157c001901b25141e280d3acc1d28f8c6c05",
+    "game": "救命我放错技能了",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：title。"
+  },
+  "BV1aHx4zVE21": {
+    "title": "自创歌曲：美好的一天",
+    "input_fingerprint": "0423b828a310a177e6bf25365fac1949bc4262360b37d5b21a9c703f84f7ff6f",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "自创歌曲、歌曲标签，没有游戏主体。"
+  },
+  "BV1aNMEz3EzZ": {
+    "title": "TOP1们齐聚奥斯汀major传奇组",
+    "input_fingerprint": "ff564d9d629300f8444721203d0f60aad05db93d8abfcc66a5eea91f5b36798e",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1aRL1zTEjx": {
+    "title": "现实里真的有这种轮椅吗？轮椅的轮子的外斜的，没见过啊，是我见识少吗？",
+    "input_fingerprint": "1671539bef14a41da2ec3343c5ffcf0dfe28c71c4aa14d1911a17244b7337746",
+    "game": "明日方舟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, description, tag。"
+  },
+  "BV1aa4y1t73g": {
+    "title": "愿赌服输！小抠脚挑战老八秘制小汉堡",
+    "input_fingerprint": "cfdd1d1238e8f34ce878ae024af89e94de5febb516d05dbaa12188de41a3b881",
+    "game": "和平精英",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, tag。"
+  },
+  "BV1ab41157B9": {
+    "title": "寅子欢乐秀每日一笑40：心脏病还是心脏病",
+    "input_fingerprint": "a57cad1ad424162625e62ec82be685f823a492acf8dc42421af664ace7377b18",
+    "game": "UFC",
+    "confidence": "high",
+    "reason": "本视频标签明确UFC，非原神。"
+  },
+  "BV1ac411f7pp": {
+    "title": "沈腾老师说我戏不错，是准备找我拍电影了吗",
+    "input_fingerprint": "259f888f1a86a5a173fa634c0220bc0bf11e490670074027b10c1212f3199a3c",
+    "game": "非游戏内容",
+    "confidence": "medium",
+    "reason": "标题讨论沈腾与拍电影、标签吕德华，归主播娱乐生活。"
+  },
+  "BV1acNyeUEpK": {
+    "title": "【Kitsune: The Journey of Adashino】狐狸与蛤蟆",
+    "input_fingerprint": "25fe39238f3f344bfb6de7f8aed1ccc5559b1fe122a1553bcd8f9a64f0daf3e5",
+    "game": "Kitsune: The Journey of Adashino",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：title。"
+  },
+  "BV1ah4y167bi": {
+    "title": "把独享给我交了【起源行动】双人18级",
+    "input_fingerprint": "d3793f3c979f0ba91f41a87507f0b38cfa72964a2572fb7749e9aa2651a0bf45",
+    "game": "明日方舟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1ajYe6KE8z": {
+    "title": "以防你不知道这里草丛可以跳上去",
+    "input_fingerprint": "67bb81c69af49921d211799c1ae1b6fade35f869e1adee18061d7b51b561edc7",
+    "game": "求生之路2",
+    "confidence": "high",
+    "reason": "本视频标签求生之路2、僵尸和草丛跳跃教程一致。"
+  },
+  "BV1atsa66EtT": {
+    "title": "Theghost鬼魂(中文联机版)安装教程",
+    "input_fingerprint": "35ebc8a4b6147d04805c11331d4afe81c49c01a62690ccf4d6d1a4512fa87aaf",
+    "game": "The Ghost",
+    "confidence": "high",
+    "reason": "标题Theghost鬼魂中文联机版，安装教程直接命名。"
+  },
+  "BV1bA4y1d7bo": {
+    "title": "【独立游戏速递】俄罗斯方块大战僵尸《方境战记》(Block Fight)",
+    "input_fingerprint": "0b7493de50b995499c2ab5c099929ec7ed49c109880f7039451777127e0132dd",
+    "game": "方境战记",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：description, tag, title。"
+  },
+  "BV1bQ4y1m7BN": {
+    "title": "锁血镜有多可怕？一语道破镜大招期间的换位用法",
+    "input_fingerprint": "2c2fa454c286d88eafd4af2c0164c36aa705b2857c5acaef1d41ae66d9ab9832",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1bV4y1e79u": {
+    "title": "炸裂小地图出金狮！",
+    "input_fingerprint": "c997ba78fbb0b3392f064566a78f5d9648e90014ab1a4d36353e95dea4ab517c",
+    "game": "暗区突围",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history。"
+  },
+  "BV1bf4y147YJ": {
+    "title": "忘记隐身又被阿三逮住了一起五排，都这么想跟保安我守家的吗~",
+    "input_fingerprint": "e9cf09e0b74880e91590ec7b04378984ee12c0fa78add9c9f7781f4bf8c163c7",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1brHuepEgJ": {
+    "title": "想做meta游戏？考虑过这2件事了吗？",
+    "input_fingerprint": "2d76356e84cdbbac2a0335b9e82450bd9af1c76abad3cc8e508e345de71fb12d",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "meta游戏开发与发行经验讨论。"
+  },
+  "BV1c34y1f7AP": {
+    "title": "爱如火在燃烧碰撞",
+    "input_fingerprint": "2c6227510abc568bb227e93cea8066a44cfd2c57106aebb96b6a6c9939ab5196",
+    "game": "无畏契约",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1c7421Z7Sd": {
+    "title": "电脑里没有原神，它就会卸载你的崩铁、绝区零！",
+    "input_fingerprint": "0a7cf027d7b50edb365180a59258d116a36649531f8c1d5202e675f706dd907f",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "标题同时涉及原神、崩铁、绝区零的跨游戏整活。"
+  },
+  "BV1cL411n7Vu": {
+    "title": "2021年端游搬砖：适合散人单机单号单开的2款端游（努力搬砖）",
+    "input_fingerprint": "b3c5650b221f639ac7705f4c6dc688996f49a3f09f26267dce365d65740f258d",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "标题明确推荐两款端游，不硬指定一款。"
+  },
+  "BV1cM411x7L9": {
+    "title": "第一次接到4w5的单子（dong狗头）！",
+    "input_fingerprint": "7c8e17ca6b3718f0fa9d6c8966b9bda0423c3d94401a3e7b701f806452c4652b",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_profile, creator_strict_history。"
+  },
+  "BV1cV411d7CE": {
+    "title": "画质助手",
+    "input_fingerprint": "ffab1c37d0e3f66c357892d792b7f1249f8c62b4ec689968b6fa545f175a7e6a",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history。"
+  },
+  "BV1cYAZzoEja": {
+    "title": "再一次用调度中必原住民Logo号整蛊陈俊琪",
+    "input_fingerprint": "8e045501437d8f20d4b0bf99172f3fc5006f2db17b5d73679f829d235c198e25",
+    "game": "三角洲行动",
+    "confidence": "medium",
+    "reason": "调度、原住民Logo号和观众暗区讨论更接近搜打撤直播内容，按Logo号语境近似归三角洲，保留不确定性。"
+  },
+  "BV1cs421K7Vi": {
+    "title": "“更像职业的一集3.0”",
+    "input_fingerprint": "d3b8371a602f6f44057c5764f68d3eebcb58f60d78b0b0ce0d70e9ce9634bb3a",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1d14y1774L": {
+    "title": "点开前：这啥怨种游戏 点开后：怨种竟是我自己",
+    "input_fingerprint": "f2032ce642bc942e10ae1c9702cb8141fb63b083f2395570ae07833323a7192d",
+    "game": "三国杀",
+    "confidence": "medium",
+    "reason": "多条实际观众评论提及三国杀，描述mirror2只是比较梗；按评论交叉线索近似归类。"
+  },
+  "BV1d14y1p7db": {
+    "title": "探营VLOG",
+    "input_fingerprint": "f28a9e3977658bb15d4727580ecfb30aed7c03686aded18ca1c3b08185f28177",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1dJPzeTEo7": {
+    "title": "当场致敬总监！donk上演外场最速传说，魔童降世，锐不可当！",
+    "input_fingerprint": "9f81cc2e8d5379302f53ad30c74ed06283068628884c8cfbf18f5254cb2f316b",
+    "game": "CS2",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1dLMMzXEAN": {
+    "title": "支持4人联机! 温馨冒险游戏【亨布莱特（Humblets）】首支预告片观看反应【附预告片合集】",
+    "input_fingerprint": "82c92e5ba2118218a338683979f8d506f7e18387698d1bb0a3ee44632027f93a",
+    "game": "亨布莱特",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：description, tag, title。"
+  },
+  "BV1dTrvBfEpo": {
+    "title": "难搞啊",
+    "input_fingerprint": "523266178986a9fd52435a1f7a07de7f96182f4230c4f041834cc0666800194b",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1derNYJERB": {
+    "title": "干代练的魔王S被完美误封来伸冤，看demo发现视角并不简单",
+    "input_fingerprint": "4ad6e01c191adf242f8e5ae7c52d08c3940aac1fe1e43d6b451835e7fbcab536",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1dkS5B9ENU": {
+    "title": "《F1® 25》修改器：无限PitCoin+无限燃料/ERS/抓地力全解锁！",
+    "input_fingerprint": "2b5f0107ce292f1eb1c7a4997fd456e2e466db4c0511734dec3b31bfeb004f28",
+    "game": "F1 25",
+    "confidence": "high",
+    "reason": "标题、标签和描述均明确F1 25。"
+  },
+  "BV1dz411B77L": {
+    "title": "画质助手",
+    "input_fingerprint": "ebc2654e32c62e3863216996ee3173fcdc39b4efbb4ded6609239fa70af35cbb",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history。"
+  },
+  "BV1e54y1B7z1": {
+    "title": "小抠脚拍一拍难言害羞告白，终于官宣了吗？！",
+    "input_fingerprint": "935c09a19c49d24ef3e9cf7aca6f6a19d3d9dc89d4405f42df1a8a655f4ba58f",
+    "game": "和平精英",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, tag。"
+  },
+  "BV1e72jYbE6g": {
+    "title": "一分钟时间学会三大对枪原则之“近大远小”",
+    "input_fingerprint": "84bb35b7e5c27f8ef7def718fee9f3e298a026041f26ed9624d089cbece490e2",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1e89cBFEoR": {
+    "title": "这是一种会炸你存档的生物？",
+    "input_fingerprint": "5baae8d047bb0a9b3447fd69cfa8bb345c5e94994ad5b5876d5abbff6936312d",
+    "game": "饥荒",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, tag。"
+  },
+  "BV1e9AbegEih": {
+    "title": "曼波游龙挑战谁家防空警报一直响",
+    "input_fingerprint": "a8f55c7fa8da6d8db236022284441bbe6b8120acad251dfba20ed194b5dc89ff",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1eKiyY5ESb": {
+    "title": "裁判检查Snax的电脑，发现系统时间被调成2014年",
+    "input_fingerprint": "b2b3796f0cdcea496490901166b12c634b99e289bdaf34dde8c5ea9c17342ddd",
+    "game": "CS2",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1eM4y1y7vK": {
+    "title": "3.6深渊12-1教科书式聚怪",
+    "input_fingerprint": "24b1ac961d38a14fb1baa52993ced05537a6a01ccc54045d399ce10c88071832",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1eQhyz5EoY": {
+    "title": "鱼吃鱼，二海",
+    "input_fingerprint": "ce7adb1ecbe396d141e7625d7e682ef119c2b3c17601d150457ea48065e12cf3",
+    "game": "鱼吃鱼",
+    "confidence": "high",
+    "reason": "标题与具体标签均明确鱼吃鱼。"
+  },
+  "BV1eWQjBaEet": {
+    "title": "7.41中立装备-天游烙印",
+    "input_fingerprint": "8bdd77728f9065acada83c3bdc4e94a7358d2941efec9e6538f742af456aa3b2",
+    "game": "DOTA2",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1ea4y167Mo": {
+    "title": "0.1%的使用率原来是这么来的",
+    "input_fingerprint": "8a7fb43b349af32e3dd7e5974b6a5d21c67c390eba77a83674a0ee99ae31d978",
+    "game": "崩坏星穹铁道",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1efpneYEpJ": {
+    "title": "advent看了我的视频，我却想起不开心的事情。",
+    "input_fingerprint": "01af4f332bc244736749b672420cb7e24727768223af36c56a950b7849fd2c6e",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1ej1xz4Egx": {
+    "title": "超级马里奥:惊奇 手机移植最新版安装教程",
+    "input_fingerprint": "c04af5430dd2a00a3d372791adcfc9581d853ba1c88021a631b554cb2f155d95",
+    "game": "超级马里奥兄弟惊奇",
+    "confidence": "high",
+    "reason": "标题明确超级马里奥惊奇手机移植教程，按声明的游戏主题归类。"
+  },
+  "BV1ej5RzcEfQ": {
+    "title": "一定要对沙鹰哥保持敬畏…",
+    "input_fingerprint": "0fb23445dc42c8f20a306ab0554841c3d22e73f2b862c65d8dcbaa35ddb5e41b",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1eqgS64E2A": {
+    "title": "全球首创！局内物资可以兑换成真实物资！能否成为下一个爆款？",
+    "input_fingerprint": "74644c9aedfa1c3c87164136b05821c832a614bb34faf0e02aa2aa205c51c3f8",
+    "game": "自研搜打撤项目（杰夫）",
+    "confidence": "medium",
+    "reason": "同账号研发项目系列；标题说局内物资换实物，未公布正式名称，不能当作三角洲。"
+  },
+  "BV1et9gBpE41": {
+    "title": "恭喜白鲨成功晋级！",
+    "input_fingerprint": "d24c98bb13ba7af9dedac5ed2080aa2f7d4c12d9f3645f34d2254295bdfe3f4c",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1eu411L7pD": {
+    "title": "速度猪。",
+    "input_fingerprint": "02c058202ba5778b91a05c0bd5c57b086433f3a1b9d1565a4c450573aaefbd3f",
+    "game": "皇室战争",
+    "confidence": "high",
+    "reason": "标签皇室战争与描述速猪上分明确同作。"
+  },
+  "BV1ev411q7j4": {
+    "title": "yc画质阁努力做到更好",
+    "input_fingerprint": "8ba0d751b1b215a3383b532d9f30f8cab20475ac5d9483afb531ddc6381e16a8",
+    "game": "游戏行业与工具",
+    "confidence": "medium",
+    "reason": "画质阁工具宣传，没有明确游戏名称，保留工具类别。"
+  },
+  "BV1evZtBLEvW": {
+    "title": "前期小逆风如何爆杀17个评分16.0",
+    "input_fingerprint": "b0ee592c6ee4e7222c88a789ca05d650d708b69dd6db849dbe8495e45083e305",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history。"
+  },
+  "BV1f7coeDE1S": {
+    "title": "椰子酒升满效果，椰子酒和羔儿酿选哪个升级，椰子酒有必要升级吗，椰子酒怎么升级",
+    "input_fingerprint": "93fd3f9f1f676cd00358d81a76f4dac291fdf23665ae9b18c07c5ff7749cffda",
+    "game": "黑神话悟空",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1f8411x7AX": {
+    "title": "面对新版本术士的三巨头，奇数战的救赎究竟是什么？",
+    "input_fingerprint": "c1606f334d6a78b9327757e0bc2e04884b61d9b293762430a2102f09d37b11b1",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1f9uqzVEtk": {
+    "title": "ReMiRiA 完走 Xaleid◆scopiX RE:MASTER瞬间！！！以及后续片尾曲手元",
+    "input_fingerprint": "c5427ffea2d50b257f69d38af6ceed74a7fda9ebfff635f1b32a739290792868",
+    "game": "舞萌",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_profile, tag。"
+  },
+  "BV1fBr9BnEMu": {
+    "title": "哭着哭着就笑了",
+    "input_fingerprint": "c2c478bc5a48f2f4745a7b275c66c9d140bdf4fd6d7dcf69da676637600383c4",
+    "game": "非游戏内容",
+    "confidence": "medium",
+    "reason": "生活记录、情感、感动标签与哭笑标题，未出现游戏线索。"
+  },
+  "BV1fCVAzoEEu": {
+    "title": "草履虫也能学会！独立游戏宣传片制作思路",
+    "input_fingerprint": "ea4260bfbe038b26aa4168c669144e230ad56acef928f346915853b496454d7a",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "明确讲游戏宣传片制作方法。"
+  },
+  "BV1fHJEzUEEK": {
+    "title": "小奶龙们给个意见，这战车到底行不行？",
+    "input_fingerprint": "71472642481f736705738481aea3cdb21d55d44200d311ea40eea9f4cfeec300",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1fPgkeiEyM": {
+    "title": "差分宇宙事件-银河忽悠（其二）",
+    "input_fingerprint": "65697b360928f351c88504a169ff8a511eb43a633d0dc1af405e7aef6c81ebb9",
+    "game": "崩坏星穹铁道",
+    "confidence": "high",
+    "reason": "差分宇宙银河忽悠事件与星铁2.3激励标签一致。"
+  },
+  "BV1fZ421M7uT": {
+    "title": "只是一个开车游戏",
+    "input_fingerprint": "fef6129ce5593fd68952d06544171629af19440c3de984a7f332651081d2e30c",
+    "game": "及时抵达",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：description。"
+  },
+  "BV1fixazMEU7": {
+    "title": "教大家怎么画错误化2",
+    "input_fingerprint": "8c270a2211e2fc1b4412125b3903689a2473b13bbddeed8123f8a91b62f8eb06",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "绘画教程Pibby角色，没有足够证据认定游戏实况。"
+  },
+  "BV1fk4y1A7S8": {
+    "title": "大虫子：好消息！对面就一个…坏消息，是理之律者",
+    "input_fingerprint": "7248db9df5b152c83a874556aac71df636cf0f4d5f296e99087edf82e90aac3b",
+    "game": "崩坏星穹铁道",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1g7j76kExH": {
+    "title": "哈哈哈  极致的镜头语言",
+    "input_fingerprint": "5d553e1d7650304b869aa6fbc4fde9ef8a6090e389bd5b503382969858ef984b",
+    "game": "无畏契约",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1gA411877A": {
+    "title": "张菠萝的游戏评测：第一期 互动影游Telling Lies评测",
+    "input_fingerprint": "b52f3f295123869c68d88ffa5ce62389bfa23e291171e49d64468eebef765463",
+    "game": "Telling Lies",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：title。"
+  },
+  "BV1gFZSYgEuW": {
+    "title": "我说小锤威能选盾击加速你尔多隆还是盐津虾？",
+    "input_fingerprint": "593cc1c2701b756a240b70b518bbf96e35e7d9cfbb3a26fbb5e51de89d0e6d30",
+    "game": "守望先锋",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history, description, tag, title。"
+  },
+  "BV1gYhuz6Eam": {
+    "title": "关于黑猴、明末为什么不加地图，感谢B友给了我答案~",
+    "input_fingerprint": "9cc1ccc4bf8cd673d77abdf494399f40a848fd19182537dfa351de28a56935cb",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "比较黑猴、明末和影之刃零地图设计。"
+  },
+  "BV1gmB9BeEXD": {
+    "title": "3.0剧情初探",
+    "input_fingerprint": "5a80777c22ee4a31451f515c90c83cbdf669be90410cdda964536b536d23c32f",
+    "game": "鸣潮",
+    "confidence": "medium",
+    "reason": "标题3.0剧情、鸣潮创作激励一致，空洞骑士只是账号名。"
+  },
+  "BV1gp5u6JEmA": {
+    "title": "【本周绅游快报】5月份游戏质询",
+    "input_fingerprint": "0eea11693083386957f65718647fe59f8f120ec57d776269824910565884af9a",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "本周绅游快报，五月多游戏资讯。"
+  },
+  "BV1gpYLzbEHt": {
+    "title": "？？",
+    "input_fingerprint": "791e1d1f2e3c1d90d1be4a6632589d2f1ad0e4ea1043cd22d9f1e2aca3599c04",
+    "game": "泰拉瑞亚",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1gt411n7dP": {
+    "title": "以DOTA2的视角玩CSGO",
+    "input_fingerprint": "2e9b8d0c0cb74f3ad2cb8ac699072afa0246fb9c5a174909c2fd067e74deb409",
+    "game": "DOTA2",
+    "confidence": "medium",
+    "reason": "描述明确PolyStrike，该视频是DOTA2载体的CS风格自定义模式。"
+  },
+  "BV1gv4y1k7D4": {
+    "title": "GGA玖宇教练赵怀真集锦",
+    "input_fingerprint": "09e722f7f6add1b93c22ce953892cb5728d84a323de5bee798b4a5578ebfd223",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1hComYMEzF": {
+    "title": "《SSVGG之歌》来了！假如生活将你折磨就SSVGG！",
+    "input_fingerprint": "20ebd0621e83c2e65ac450ef26486acd361cc61419f84a200ddbd766d625a678",
+    "game": "非游戏内容",
+    "confidence": "medium",
+    "reason": "SSVGG之歌的生活情绪整活，未指向守望先锋玩法。"
+  },
+  "BV1hDV66qE8m": {
+    "title": "【6月绅游最全消息】有那些值得我们期待或者按时发售的",
+    "input_fingerprint": "d1a561e6783af4bbb9ff2ea0d9ffdae65e35874d9578b17155e7101443762215",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "六月多游戏发售消息合集。"
+  },
+  "BV1hF411Q7Yv": {
+    "title": "运营日蹦床vlog",
+    "input_fingerprint": "04588b68dcbea80050cb9a02e9cb6caee59830c7b71264a041d8b0d72d1b23f4",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "蹦床vlog和运营日生活记录。"
+  },
+  "BV1hLYR64Eto": {
+    "title": "我制作的怪物猎人宝可梦游戏-怪物猎人激战 新怪物 角龙",
+    "input_fingerprint": "4313f28717ca3333924bf5cb118cc0fc3a34f0697390e40e9fc15f2819eb5e4d",
+    "game": "怪物猎人",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, tag, title。"
+  },
+  "BV1hN4y1372h": {
+    "title": "锐雯三杀真的帅！（世界赛高光集锦）",
+    "input_fingerprint": "44886fe8f9d9f0c4860f7f851914625e225037f96589f46315852c2a6aeff8b3",
+    "game": "英雄联盟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1hUyzYUEBv": {
+    "title": "一个极致囤囤鼠悲惨的命运，再不复刻莱欧斯利我真玩不下去了",
+    "input_fingerprint": "889dd88fda3193411c608666ebbc5289e088e7fcf78881a3e436a66d4eaf2917",
+    "game": "原神",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_strict_history。"
+  },
+  "BV1ha4y1574B": {
+    "title": "第40期｜外星人模拟器：黑色幽默无敌了！",
+    "input_fingerprint": "e0259210b18390b38174ef285bde1fbdfd4eb26d1e5d0415783731f5efed3bf8",
+    "game": "外星人模拟器",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：title。"
+  },
+  "BV1he411R7Xg": {
+    "title": "坏了，这个水手真会游泳【赝波36】全网首杀【水手：水性】",
+    "input_fingerprint": "8c9d5163946814a944a31c7d0137fbb0797f0de9e6f7a224e13b48d289aabfee",
+    "game": "明日方舟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history, description。"
+  },
+  "BV1hgZvYKE21": {
+    "title": "崩坏星穹铁道代肝价格表：3.1版本最详细价格表，接三服，全程直播，托管/主线/宝箱/活动等，也接原神代肝绝区零代肝鸣潮代肝",
+    "input_fingerprint": "ac883bdeebb0b28a8cb017a6b2eb97034e62143c45fad59c565c2e5a89269f7c",
+    "game": "崩坏星穹铁道",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history, description, tag, title。"
+  },
+  "BV1hp4y197yx": {
+    "title": "画质助手",
+    "input_fingerprint": "13c755ce6c8ede1ab3750f284b96588924f03be47a816b043fe146209110a02c",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history。"
+  },
+  "BV1ht421K7sC": {
+    "title": "【6.3】NIKO化身理发师！太子泪洒舞台！新大厦被冷落！VP官宣新教练！",
+    "input_fingerprint": "469eede07642881cd47d0c04c6582bf8eb44b9abb293e8d0b1de8b0474ce1612",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1iA3He6EET": {
+    "title": "差分宇宙事件-银河商人（其一）（选项一）",
+    "input_fingerprint": "c0df670f7cc1b9991523ccc5dfc838c56856c117059bfc26cb6ef2c4b36902fa",
+    "game": "崩坏星穹铁道",
+    "confidence": "high",
+    "reason": "差分宇宙银河商人事件与星铁2.3标签明确。"
+  },
+  "BV1iAkMYwEfV": {
+    "title": "大的来了！携手AYCS2带来了赛事百万粉丝的活动？！",
+    "input_fingerprint": "731b3f5a34ce0d8a6205e4a1fe64bb2621786cd49db1d2a49dbb99a5d789d1ba",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1iD4y177UJ": {
+    "title": "点开前：不就是养猫吗  点开后：这是猫？【鸡腿独立游戏推荐】",
+    "input_fingerprint": "aeb6e78f9ba2a176dd452ba9378b0a0b75fe0f1e5e8ef9aef28090bdf9250188",
+    "game": "猫次郎",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：description, tag。"
+  },
+  "BV1iJ411s7aL": {
+    "title": "圣诞活动西怡乐必三星过关技巧|后宫秘史|后宫宛如传|爱江山更爱美人|我在大清玩暖暖|人生若只如初见",
+    "input_fingerprint": "f9c651d1f092793bbf76cd9e8de043a21946a19dcef8844b576e119d6b7ea5c4",
+    "game": "爱江山更爱美人",
+    "confidence": "medium",
+    "reason": "同一账号的同作多个别名，统一到爱江山更爱美人。"
+  },
+  "BV1iN411i7MG": {
+    "title": "敢惹瓦尔特！？",
+    "input_fingerprint": "08e276774fcab869a126523b9460337b690558f5139cd2c0fd16c0ee5abd5163",
+    "game": "崩坏星穹铁道",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1iN411y74E": {
+    "title": "好评率仅7%的游戏,三国杀劲敌！全世界玩家最团结的一次！",
+    "input_fingerprint": "333f58f03c66726fc6e538c907ea86310c9161277827f043b832676205963ae9",
+    "game": "战争雷霆",
+    "confidence": "high",
+    "reason": "标题三国杀劲敌是类比，实际标签战争雷霆与观众评论支持战争雷霆。"
+  },
+  "BV1iP411t7Vq": {
+    "title": "带带探索度",
+    "input_fingerprint": "fa46c60e046227fab230148a42b6f910b0635111ea2c7182f80e4ac11f99fb36",
+    "game": "原神",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_strict_history。"
+  },
+  "BV1iQEC6wE4N": {
+    "title": "Major传奇组了Donk还能炸？绿龙对战NAVI(沙漠Ⅱ)Donk(19-6)的第一视角POV解说版",
+    "input_fingerprint": "256abb7e14cb524dc803b4899ba38420cb66c71a14579227af605e66cd73fb32",
+    "game": "CS2",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1iW411f72E": {
+    "title": "寅子欢乐秀每日一笑篇20：东监区苏哥听过没有？！",
+    "input_fingerprint": "82cc618d3c842488f31e9a9ec59000689862f920438bb918cee775bcda3087df",
+    "game": "逃脱者",
+    "confidence": "high",
+    "reason": "本视频标签逃脱者、越狱，原神代肝为当前账号名。"
+  },
+  "BV1iXQvBsEF6": {
+    "title": "别再乱补B门烟害丢队友了！速学沙二B区守包顶级道具套餐！自助反清闪在结尾哦~",
+    "input_fingerprint": "471bc9dc7a34048b377bf5e0cc776b83714e30133d98fcac2e4378093d304d19",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1ifL9ziEXn": {
+    "title": "你在架尼吗！NiKo的K1最新预瞄合集",
+    "input_fingerprint": "69bfcb78d738da134aed8f5f0275c78c25679fe1f8ce0cf8736eb260b944a832",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1iqR2YiEfK": {
+    "title": "【CCE】高效练枪，快人一步！光靠练枪就能练上S的教学来了！",
+    "input_fingerprint": "68cb238176629b428991e49abaecd43ac8ebb48f430837612189094e4d82c3c3",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1j4421S7PF": {
+    "title": "撤离电话新手高手",
+    "input_fingerprint": "35b20bbdb8b52cc9a0cdf68f9b1776d468550c2e8322b407ad841dc41b90a459",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1jBc9e6Eiy": {
+    "title": "鹰角到底会不会赚钱",
+    "input_fingerprint": "75399ddd3b9b64bc932750019f4dc4ec1638d8231490ac2e57c4d9cae656cefa",
+    "game": "明日方舟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, description, tag。"
+  },
+  "BV1jG3o6DEKA": {
+    "title": "我做了一个无聊的怪物猎人宝可梦",
+    "input_fingerprint": "4063b959271db5999c8846d7b6d21a35c397e653adf6822cbd12cfc0d93afff7",
+    "game": "怪物猎人",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history, tag, title。"
+  },
+  "BV1jHmUBJE4J": {
+    "title": "“粉毛女孩，今天将是你和你同伴的死期！#。*$&”",
+    "input_fingerprint": "5cd692b025461dd0a234da13d45871e33f776dee4cc001b97e873ee2cb1c915f",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "Pibby与环保剑角色绘画二创，未指向游戏玩法。"
+  },
+  "BV1jX4y1C7bH": {
+    "title": "建议各大俱乐部学起来",
+    "input_fingerprint": "c796b6b17831dbe404ee6bbf95e24aaddf04500fabd5c8dc80aae4b4d00bfeda",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history。"
+  },
+  "BV1ja1TYNEgS": {
+    "title": "七阶排位跛脚羊",
+    "input_fingerprint": "ead7c7512c7ff5cbab4c9a8038fb07f004addda0508fd3d933e7e958c106eb3f",
+    "game": "第五人格",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history, tag。"
+  },
+  "BV1jf4y1V7xd": {
+    "title": "2021端游搬砖：一款每天手动搬砖收益达到200-300的端游（努力搬砖）",
+    "input_fingerprint": "c8a4a8b55bb93f848e889e525fb11d2a4ddeb31aed5f10d6a58dda126f30ea5a",
+    "game": "新天龙八部",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history。"
+  },
+  "BV1jgMbzmEvQ": {
+    "title": "水友赛",
+    "input_fingerprint": "300c39496715269422c35ce60cbc81bff60974b5b61930b88e66fd93d7968bba",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1jgYSzvEHw": {
+    "title": "小花唯一的优点【日常之下#6】",
+    "input_fingerprint": "5f97e821afd955819e5b425fa2b82076d9cb3c9039e85abd2ad50d49fad60a30",
+    "game": "传说之下",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history, tag。"
+  },
+  "BV1jq4y1f7dL": {
+    "title": "【李皓辰】我只喜欢快节奏，这会让我变强。4分钟超神妹子直呼内行！",
+    "input_fingerprint": "15a1746b1128012ae7eff4b4f6bba6eadad913b6227b376fa8fbae11879dc6df",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1jx411Z797": {
+    "title": "【这不是TNT】寒冰飞镖就是强，两次暴击直接带走",
+    "input_fingerprint": "bec566065e140d3fc6e92083bccd03037f4c9e99f413ec51f6bdec7a3900af70",
+    "game": "这不是TNT",
+    "confidence": "high",
+    "reason": "标题与标签明确这不是TNT、TNT弹道轨迹。"
+  },
+  "BV1k14y1s7Ko": {
+    "title": "请叫我萌新的噩梦!!!!",
+    "input_fingerprint": "d312b794c278c96e86660f4a9788b5b10c258ac9d2f47fd311a82fd3cf0e8b8e",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history。"
+  },
+  "BV1k44y117Xr": {
+    "title": "那些值得我们永远铭记的挑战者——历次合约首杀纪念集",
+    "input_fingerprint": "94a1751e5537d52715f6583ece5dd7df378fcbde376d7747d3783eca0ff6cd84",
+    "game": "明日方舟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, description。"
+  },
+  "BV1kAqABBEyM": {
+    "title": "这是一颗砍不完的树？",
+    "input_fingerprint": "a37494a5d98d8bce577065d9477368107465584005ba70a9bea4294ca644eded",
+    "game": "饥荒",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, tag。"
+  },
+  "BV1kH24YiE4q": {
+    "title": "手机版gtamod版本",
+    "input_fingerprint": "09839fe7e1c77070bbb1bf510134c155d0cdb69dfe8beba71a8bb56cb84ae9d4",
+    "game": "侠盗猎车手（手机版）",
+    "confidence": "medium",
+    "reason": "标题明确手机版GTA mod，缺少足够信息细分到系列版本。"
+  },
+  "BV1kU4y1B7H6": {
+    "title": "最让人痛苦的是做选择，当然你也可以做那个支配者。",
+    "input_fingerprint": "7f168df92b86189477ba7613bc6ffd60593e7825d028b3ea25fbcfbc8cead62c",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1kUoKBAErb": {
+    "title": "为什么芝士蛋糕不能吃？",
+    "input_fingerprint": "bf2f5ef757815dfeca11c0f75f680883475c95a8671f38e4909927c0c396310d",
+    "game": "饥荒",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_profile, tag。"
+  },
+  "BV1kV41177r6": {
+    "title": "韭菜游戏评测",
+    "input_fingerprint": "3ed72ad5e971d21b837c40e1d63d357a29ca4e63171cf5b5c1678c4470666918",
+    "game": "天涯明月刀",
+    "confidence": "low",
+    "reason": "视频题名与标签泛化，无具体游戏线索；暂按同作者严格已识别作品中占比最高的天涯明月刀近似归类。"
+  },
+  "BV1kfDTBXEhd": {
+    "title": "《浮木祭天 法力无边》",
+    "input_fingerprint": "7c01d348a99347ef6dfae2775c78bbe18964b379a50e4cdb66bfeb9c6ba59621",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1kjwde4EZR": {
+    "title": "顿悟小片——预瞄",
+    "input_fingerprint": "be81d15c0d3022914a01d25b477563575af3c7094cc866f44f63b132875279e9",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1kp421Z7kk": {
+    "title": "十亿场敖隐告诉你这波刚上线就废了",
+    "input_fingerprint": "4fa2c727d44fd47791f77435710bdd82b9175e860921a5ed486ecd442c4a75e8",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history。"
+  },
+  "BV1kqE1z8EUj": {
+    "title": "一个短片告诉你亚服高分小锤一波下来可以干多少事",
+    "input_fingerprint": "ca010506ed179d1a5207aee6af90a4acf74fb987dc771fed25be14df925bd590",
+    "game": "守望先锋",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history, description, tag, title。"
+  },
+  "BV1kt411M751": {
+    "title": "小抠脚Vlog：参加轩子小姐姐活动，又是一次_____的体验？",
+    "input_fingerprint": "d14209006c9da2c62883a1fb9bd2315be889bf4a83ae2af7a027331e9963f586",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "标题小抠脚Vlog参加轩子活动，简介活动花絮，归主播生活。"
+  },
+  "BV1ku411k7Ez": {
+    "title": "【和平科技大学】如何用喷子喷哭对手",
+    "input_fingerprint": "60a29eb592f76a0af0d50f12a2f4bc9a1e566656b2b7c42401e36150ca26afe8",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1kwB9YREXF": {
+    "title": "800分的选手并不菜，只是强的不明显。",
+    "input_fingerprint": "0ee2c7b8521c711ec44fb539943c48c06d7a1a55d1f6147acb3c091314fc86d3",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1m2tSzGEo5": {
+    "title": "四个人凑不出个胆？这个破喉咙的游戏",
+    "input_fingerprint": "faf8ac1f018a86ae73c0503c5afc9121dc6d75e2d01e283e2aa033de9ebdeda2",
+    "game": "Must Scream",
+    "confidence": "high",
+    "reason": "标题尖叫才能跑、标签mustscream与描述游戏名明确。"
+  },
+  "BV1m44y1t75B": {
+    "title": "三栖全能艺人姿态！Uzi秒变迷弟丨周淑怡：真的可以！【把把C】",
+    "input_fingerprint": "6d05d6fd801a3715c6ca097ae5cffc1cadf1cad2a77ee543dc1c680ceb0d4a3d",
+    "game": "英雄联盟",
+    "confidence": "medium",
+    "reason": "姿态Uzi周淑怡、英雄联盟10周年与LOL标签共同支持英雄联盟圈内容。"
+  },
+  "BV1m9f4BTE34": {
+    "title": "传送门神秘小彩蛋",
+    "input_fingerprint": "9da73ee40f2eb6884bb76398260e73b4348e16bc590eb13e2009495d4f6bc79a",
+    "game": "传送门",
+    "confidence": "high",
+    "reason": "标题与标签均明确传送门彩蛋。"
+  },
+  "BV1mE411r7V9": {
+    "title": "寅子欢乐秀每日一笑60：性感猴酱在线吐槽",
+    "input_fingerprint": "5fb357f7425f2afe2e88994509889de51c2f3697ae79bc532917bd3517b91082",
+    "game": "西游记之大圣归来",
+    "confidence": "high",
+    "reason": "标签和描述游戏名均明确大圣归来。"
+  },
+  "BV1mP41137HL": {
+    "title": "学了这个，再也不会选错验证码了！【独立游戏速递#43】《噢我的AI》(Omi Oh My AI)",
+    "input_fingerprint": "c9fafe8ebfde2c24cbec30fa98f32f0c5d498dc9a88d716801d5104f645b179a",
+    "game": "噢我的AI",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：description, title。"
+  },
+  "BV1mP411F7Ca": {
+    "title": "五个长期任务，早看早做完哦！",
+    "input_fingerprint": "72ea3271d102fffdc8605242ab168e008e3fefbf78a3e4a0a814e9a126c18705",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1mP411T783": {
+    "title": "雷神复刻-四星专武渔获获取攻略",
+    "input_fingerprint": "326e97668f9479d2298547825446c675fc8f1e5f7fc9bcaf78736f87118c11d3",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1mU421d7NQ": {
+    "title": "屏障生存？这不是给我牢住了吗？还好有鬼龙固拉多！！！",
+    "input_fingerprint": "8c2c80d9ae2f25337157ae32d31b0b06102dceabd8b68e70ed5be963d259fac7",
+    "game": "我的世界",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, creator_tag, tag。"
+  },
+  "BV1mu4y1j7KQ": {
+    "title": "通关横版黑暗欺骗第一关没有第二关。",
+    "input_fingerprint": "bc78bfedf20852fcbb45ba9b2c3ff56fa405162ff519015bf8898f0ef7bf0f92",
+    "game": "横版黑暗欺骗",
+    "confidence": "high",
+    "reason": "标题直接给出横版黑暗欺骗通关内容。"
+  },
+  "BV1myTKzwEyB": {
+    "title": "在皮肤细节这一块",
+    "input_fingerprint": "9560a9360cf355b2ac9b0b47c2f508efaf8e7f6ee5fb6f938b673e6a3b6b3c24",
+    "game": "绝区零",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1n8411Y7jj": {
+    "title": "网友：还是个韩国游戏？！【10月独立游戏红黑榜<总结>】",
+    "input_fingerprint": "c077b982e2a4fc0eaed1d5b908d92b0273e603f4410782113f6c20bea715bb0d",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "十月独立游戏红黑榜，描述列出六款不同游戏。"
+  },
+  "BV1nKc7zKEHZ": {
+    "title": "马年打CS不马枪！CNCS战队祝大家新年快乐~",
+    "input_fingerprint": "413dade216b4d699a657e444fa30b3b3547225b56c83595410a6dca23610617a",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "马年新年祝福与当前CNCS战队语境，结合本期发布日期归CS2。"
+  },
+  "BV1nW411E7z4": {
+    "title": "寅子欢乐秀第一期:刘家断腿流！",
+    "input_fingerprint": "4eab920e85e55c493f85fc615d335870966be7cb78b754030156ba3056cd2661",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "描述相关游戏并列蜡烛人、骑马与砍杀、UFC。"
+  },
+  "BV1nXkBBSEAF": {
+    "title": "103买这条龙皮肤，你愿意吗？",
+    "input_fingerprint": "f28d5072045a5fbc08f64abc759aaf2c09fa83ac7320f830109f699e48871790",
+    "game": "DOTA2",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, creator_tag, tag。"
+  },
+  "BV1ne4y1X76o": {
+    "title": "看到的都会问一句：他怎么活到决赛圈的？ 这大哥真的太可爱了，在我碰到的这些小菜里面名列前三",
+    "input_fingerprint": "76f24856ebe766eb9cab350ff1239b7e6a6169cfd3d9c12d62ac8280a8366815",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1nn9WBvE8Z": {
+    "title": "这就是天赋型选手吗",
+    "input_fingerprint": "25c6404ce4dc7e3dfa7781451d88bdfbe73c52226f789f448f6d2fc22cb7b316",
+    "game": "鸣潮",
+    "confidence": "medium",
+    "reason": "本视频唯一具体游戏活动为鸣潮创作激励，不能按星铁作者名覆盖。"
+  },
+  "BV1np421y7JR": {
+    "title": "原神代肝代练崩坏星穹铁道代练星铁代肝代练崩铁代肝代练4.5最新价格表，最详细价格表，接官服b服米服，需要详谈，同行打广告点赞即可",
+    "input_fingerprint": "9c768b1932568c4f0010a62d6dd1c1070511e2c62bf157c2b54bccc70efde37f",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_profile, creator_strict_history, title。"
+  },
+  "BV1nzF8zMEbU": {
+    "title": "装备你投资打到全归我￼",
+    "input_fingerprint": "a6787e0fc4e93592ef36c9bcb501252e170b06c76c38e8dd11353d47b31a3d6c",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1o1ET68EMa": {
+    "title": "笑了一个月才舍得发出来。",
+    "input_fingerprint": "c4f7336d4ae64909e7a7c4d2412839dee9f783fcd66f3c6c441f8ebf83dfe893",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1o8411X7bZ": {
+    "title": "论寒霜弹在赛车模式中有多么重要？",
+    "input_fingerprint": "c99062b12ecf5034aa7f49957282adfd137fcfaed4cbb5914db873d23b2ac522",
+    "game": "重装上阵",
+    "confidence": "high",
+    "reason": "标签重装上阵和寒霜弹赛车模式明确。"
+  },
+  "BV1o8PWz9EFd": {
+    "title": "顶富都是玩熊大快跑的",
+    "input_fingerprint": "fe02621109ebaea8a75ca7a3595afe29e5b972ebbbd59fa95387de274d2facf4",
+    "game": "熊大快跑",
+    "confidence": "high",
+    "reason": "标题与具体标签均为熊大快跑，不是王者荣耀。"
+  },
+  "BV1oECdBfEiM": {
+    "title": "world.execute (me) ; 但是Pibby唱",
+    "input_fingerprint": "e255ef61d4086909f063b65f2c2bd4fd3bbf28c88f9f9c049786c31ff5352024",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "描述明确Mili歌曲的Pibby AI翻唱，无直接游戏玩法。"
+  },
+  "BV1oMnW62EvZ": {
+    "title": "全新物理排球游戏！扣杀爽啊！",
+    "input_fingerprint": "13d9a482b47194d72feec1f16a7ba71b6e862d238bcac10d9d418f790ef64950",
+    "game": "物理排球",
+    "confidence": "high",
+    "reason": "标题物理排球，作者同一排球开发项目。"
+  },
+  "BV1oSuQ6AEtZ": {
+    "title": "纯PVE搜打撤！环境优美 物资丰富 拒绝高压PVP",
+    "input_fingerprint": "d7f91d0dd61ed765bc8bdca959756d387ea41f86ae3d0f43090eb868558ad324",
+    "game": "自研搜打撤项目（杰夫）",
+    "confidence": "medium",
+    "reason": "同作者自研搜打撤系列，三角洲和暗区为竞品标签，项目正式名未提供。"
+  },
+  "BV1oUNs65Ene": {
+    "title": "新的iktv诞生了。",
+    "input_fingerprint": "4f511ea3d6a03185467ac24954eea5f7e5dcf37e671917ae608f62864c7e40d6",
+    "game": "鸣潮",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1oVZaYiEQC": {
+    "title": "被霓虹人提醒，差点就忘了有个四十岁的大妈在搔首弄姿",
+    "input_fingerprint": "3280c5760176789e7708560edb9b023d72047188eaf03814173a5f71fdc96f1a",
+    "game": "明日方舟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, description, tag。"
+  },
+  "BV1oYG86LEqW": {
+    "title": "锐评【幸福岛DLC】我既然绿了我自己",
+    "input_fingerprint": "9ccbe1facf3fa335473b19b655569cb00287a9be381c3d687064a299e23102f7",
+    "game": "幸福岛",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：title。"
+  },
+  "BV1oZ421N7ga": {
+    "title": "【原神代肝】好了，开肝吧！这下真就肝上长个人了哈^_^目前需要找原神代肝都可以找我！也代鸣潮代肝",
+    "input_fingerprint": "ed8e2ea14d654848b2ad88b1194f4f176165c9ece7225c00f61e77679a072034",
+    "game": "原神",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_profile, creator_strict_history, tag, title。"
+  },
+  "BV1ogt7eTEwD": {
+    "title": "玩游戏只玩舒适圈。",
+    "input_fingerprint": "05bcbbf42c0853bc72f6d5e619ae814aab437ff92222010c6c29de2eccba28f0",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1oi4y167zn": {
+    "title": "《700分打500分算炸鱼吗？》【巅峰对局】",
+    "input_fingerprint": "8bba6cf65e55b36415c3b57d37c37bafca2a2d824b90efbd23fb181f217fdd77",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1ovt66UE9x": {
+    "title": "我制作的怪物猎人宝可梦游戏特殊卡牌抽取系统 怪物猎人激战",
+    "input_fingerprint": "de6ab03a401b07a85c43e486d7481ecb1d3df52b55c05a8fdb8575d68fc7308a",
+    "game": "怪物猎人",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, tag, title。"
+  },
+  "BV1oz4y1D7Ro": {
+    "title": "主播集会！柔柔告白小抠脚网恋成功？难言在提刀的路上！",
+    "input_fingerprint": "c87088c19f2e181004732e547e48b3ab674b8662bfd85cd9c1331502138b0c6e",
+    "game": "和平精英",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, tag。"
+  },
+  "BV1ozBYBEEDE": {
+    "title": "为什么二游圈最夯的两款游戏都是韩国厂商?",
+    "input_fingerprint": "1df443f639bba6902784a9c0878608ff600d5df49bab06f5adc7cd361aa9b7fe",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "标题两款韩国二游，标签棕色尘埃2和边狱巴士，属于双游戏比较。"
+  },
+  "BV1p24y1g7Zq": {
+    "title": "谁不信我笑他两年半，活邮账号免费送",
+    "input_fingerprint": "01a945525218317c9530a2d3fe8903ad871464fe780b40b55d1f2a9a42865588",
+    "game": "原神",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history。"
+  },
+  "BV1pB4y13781": {
+    "title": "妮露和赛诺材料一览",
+    "input_fingerprint": "e450e232bcb801dbdb87eaa117b92e5a5ed5f8e393a6dc910cb62369dee2b1e2",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_profile, creator_strict_history。"
+  },
+  "BV1pC411V7NJ": {
+    "title": "物法双修流司空震，难道他真是个天才",
+    "input_fingerprint": "8e5b30f8845cec5d2268d2ea301489940099937cabe1042743c5509328eeaee4",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history。"
+  },
+  "BV1pN411M7MK": {
+    "title": "【哈德杂谈】想做独立游戏，别踩这几个坑",
+    "input_fingerprint": "d5f92f1ac96123fc2e79d4e4fc3f15136c30b8478fbc42ceec66987b3fb23eba",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "独立开发踩坑经验，逐鹿战棋仅为作者固定推广。"
+  },
+  "BV1paG16wELV": {
+    "title": "hs天选之人测试2026.05.27",
+    "input_fingerprint": "b523ae8a13ece24421b68877b339c8d04fe43a136b7be3d3344a0629a38d3710",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV1ph411Q7Xb": {
+    "title": "李信只玩光信，牙膏只用..？",
+    "input_fingerprint": "a31bc61a1e2fa23221336046fa0a6eda5c9e973c776b0d9a9545fe80ec8ac677",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1pqH3zVEij": {
+    "title": "你的打火机已经被我碰过了",
+    "input_fingerprint": "4a9974a9628ec9a9e86abb233f972571c78269ed49cbdb3bfd29f170aa4f5b00",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "打火机主题与标签，无游戏依据。"
+  },
+  "BV1pqyeYQEbZ": {
+    "title": "gta手机版无限时间",
+    "input_fingerprint": "6d81cb309f672ede0e833a30ca8fa6a4e0215bd94eae1c6182bdf7bf3af570da",
+    "game": "侠盗猎车手（手机版）",
+    "confidence": "medium",
+    "reason": "标题与标签GTA手机版，不能按黑神话频道名归类。"
+  },
+  "BV1q7bP6EEzG": {
+    "title": "《这个梦，我做了十年》",
+    "input_fingerprint": "1ad0acf0ad9c8a371b72c104dc26fb3f9c1e21cc913f413f652b078b183f04d2",
+    "game": "我的世界",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, tag。"
+  },
+  "BV1qC5TzTE9z": {
+    "title": "yj爆高姿了，前几天yj整了个高校小说比赛，结果来了个获得过银河奖的大佬",
+    "input_fingerprint": "b33a012308f646957798c5888b35d421db3edd12c8af93121d179eba81ee6e7b",
+    "game": "明日方舟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, description, tag。"
+  },
+  "BV1qCaMetEvD": {
+    "title": "令人期待",
+    "input_fingerprint": "83a50c0649ce65fd41ee5aa346df6d0d5b8ac35fd22d557d290babd25dd861c0",
+    "game": "绝区零",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_strict_history, tag。"
+  },
+  "BV1qJ4m1M7jC": {
+    "title": "杨叔 ● 真正的无限推条来了！！！",
+    "input_fingerprint": "0a31900d5bf0cde72ea4424ac0e9ab3a533ca5c6dc955f47b5d4e136ddfc12cf",
+    "game": "崩坏星穹铁道",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history, creator_tag, tag。"
+  },
+  "BV1qL411Q7AD": {
+    "title": "想象中的代肝vs现实中的代肝",
+    "input_fingerprint": "5fdb5c14ec0e29e7de2ab53e04381c8d607dcfcc830a5af02d0095f670249d85",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_profile, creator_strict_history。"
+  },
+  "BV1qMe9zjEqF": {
+    "title": "【明日炿领域大神】伊内丝反三精彩直播回放",
+    "input_fingerprint": "94c765ccf05357cc11bfb77ee80099fec2aa1f22d35f85c8df91a0eba40d70ea",
+    "game": "明日方舟",
+    "confidence": "medium",
+    "reason": "标题伊内丝、账号明日方舟领域大神和应援标签一致，火影格斗为跨界梗。"
+  },
+  "BV1qTiqY8Edk": {
+    "title": "熔炉密林 毕业装 全满级武器 全满级防具 全满级宝石 全地图 全猎人之路 控制台护肝指令教程 4孔武器泥头车配装分享",
+    "input_fingerprint": "e2a4f830f2e531e03440c71a66231e98683ad2b16425d8ced0a31d999c885a5b",
+    "game": "熔炉密林",
+    "confidence": "high",
+    "reason": "标题、武器防具与描述明确熔炉密林，饥荒仅为频道其他直播项目。"
+  },
+  "BV1qWyYYrET2": {
+    "title": "因为选错发demo的时机，我错过了大量Steam曝光（泪）",
+    "input_fingerprint": "7474427952fc6210e5e9f98f97418b75747bb289bcf90473401d3d97a3ef0279",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "Steam demo发布时间经验，未涉及单个游戏的玩法。"
+  },
+  "BV1qcxpz3EYC": {
+    "title": "《酸了个奶nai是女孩》",
+    "input_fingerprint": "4d09b367d2ce71c17f43f4460b3226791e79ab1728c1c7187115c45ef2fb421a",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "女孩故事嘉然主题，未指向空洞骑士。"
+  },
+  "BV1qjtRzMENA": {
+    "title": "严查！",
+    "input_fingerprint": "add914085c6cc66214c3e3e13b05be0c362823b6c0f209147893dd11de3032bd",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1qp8c63EdT": {
+    "title": "袁富贵竟然表白乔乐！作为乐家最强狙击队直接和袁富贵单挑！",
+    "input_fingerprint": "4d52015fe0d79c41ae8f0590693d00330ad8f35723da819638ece3ba81ab4fda",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1qw411P7LN": {
+    "title": "治疗你的电子阳痿 steam秋季特卖前五游戏推荐",
+    "input_fingerprint": "8c6c3e9f7d890f29d2b33918874debbf153b05097f6a8c68c45d7479171a249d",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "标题前五游戏推荐，明确五款合集。"
+  },
+  "BV1qyfgBuE1p": {
+    "title": "再怎么加强 都只是凤毛麟角罢了",
+    "input_fingerprint": "6bc688cdb0affcde8beccbf1a2a4a5f2f4bb8978454cbebaf6cecf9854be4cbd",
+    "game": "无畏契约",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, tag。"
+  },
+  "BV1r3pmenEW3": {
+    "title": "2打1是很有意思吗？",
+    "input_fingerprint": "3b363dd6305ce03bedc3ac028ba89d849268147f702916d06efe9c7e3b70234f",
+    "game": "永劫无间",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1r5411o7P7": {
+    "title": "【Steam推荐】2022年最受期待的10款种田游戏！（上）",
+    "input_fingerprint": "a5f188e03ffb625c93a275ca01217f1fd8ba3de85f6b4fef337e7b1ff5667316",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "标题十款种田游戏推荐，描述列出多款。"
+  },
+  "BV1rN4y117VX": {
+    "title": "Maybe新身份：网易办公室副主任",
+    "input_fingerprint": "256863e2ff317ceb19caa195c5cd1c7fd32ebfc55192807e69775eeb235614dd",
+    "game": "DOTA2",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history, tag。"
+  },
+  "BV1rYnh6CEmd": {
+    "title": "代理人档案丨知更鸟",
+    "input_fingerprint": "19c987e90c47faa84e0b58704fa4df6fc0f0132bf505cfe4d8af05b01d2c0835",
+    "game": "绝区零",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, tag。"
+  },
+  "BV1rZ6KYfEYf": {
+    "title": "要素拉满！瓦学弟初入CS就能体验到这么高质量的对局!",
+    "input_fingerprint": "8eeaa6004cdd4b9461831a8ddc48765dbec1da2475ebc4fd1da6adb04b498d1f",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1ra4y197fm": {
+    "title": "我丢，后坐力转向",
+    "input_fingerprint": "2c305e0a4ad5010553d09d37d5ae3e11765fd0562f28018ba5f06dd25e9ca23d",
+    "game": "重装上阵",
+    "confidence": "high",
+    "reason": "标签重装上阵，标题后坐力转向是造车玩法。"
+  },
+  "BV1raFBevEWT": {
+    "title": "原神代肝价格表，也接崩坏星穹铁道代肝绝区零代肝鸣潮代肝，全程直播，接托管/全宝箱/活动/主线/支线/材料/神瞳等，官服b服国际服",
+    "input_fingerprint": "605d81146d07dc57203cd15bfe82c9229983a7ef6b7d63e8ebae93081ea463dd",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_profile, creator_strict_history, tag, title。"
+  },
+  "BV1rakqB5E8K": {
+    "title": "更新了！！！DOTA2x怪物猎人饰品联动！！！雄火龙变龙骑变龙！帅爆了！",
+    "input_fingerprint": "631c7642ec8ddfeb0a5b557c0b7649c538001d43a06b440e18b8503a1dc0d394",
+    "game": "DOTA2",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history, tag, title。"
+  },
+  "BV1rd4z6HEiS": {
+    "title": "为什么环形地图不能玩？",
+    "input_fingerprint": "97b86db6df448a5e1f910f96499c5a5ecf2544b437b71533d9c7a96e59dbceca",
+    "game": "饥荒",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, tag。"
+  },
+  "BV1rf1TY1EYa": {
+    "title": "管结果 是对 是错 是福 是祸 是我",
+    "input_fingerprint": "7de6d01d64bc0f433388ceb15ddd48e904bcc3a1eba82810e18996838383b815",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1rg9nYNETF": {
+    "title": "顿悟小片——手眼协调",
+    "input_fingerprint": "c967eaa5339ff470858c8def037a62f5ec6d9758c94b7ba07cb302f989990361",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1rkt8zVEUD": {
+    "title": "独立游戏开发：读评论第2期",
+    "input_fingerprint": "6c93886ad7dade06c95514701f9efbf16f875aaf4fee2226f601a9832cfa0cd6",
+    "game": "天火行动",
+    "confidence": "medium",
+    "reason": "同一开发者的天火行动开发系列，本期是读评论更新。"
+  },
+  "BV1rmTwzCENi": {
+    "title": "奶奶的第一颗非洲之心！",
+    "input_fingerprint": "fe48999c4e257108a7fbd67057a4d7fbd4141fd7df9bd863b85bf2ab8aa2d540",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history。"
+  },
+  "BV1rrn5zVEuf": {
+    "title": "棱镜勋章田园风建家",
+    "input_fingerprint": "ecb3b863fda05294754f6bc71bc4ee8b91ab849aa8582b4d23755d82e2bb0016",
+    "game": "饥荒",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1ry6pYkEpA": {
+    "title": "小发发教你怎么打steam捆（抱）绑（大）包（腿）",
+    "input_fingerprint": "067c0d9e9ea78ebecfaae8843a5f97f1379c52fd6ac4381606c8964eb3f0ca4d",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "Steam捆绑包发行方法教程。"
+  },
+  "BV1ryfKYVERF": {
+    "title": "顿悟小片——有效练枪",
+    "input_fingerprint": "ff1566aca48180f770f451b6ab6cf3b147abed2667aaae68e09bc7f345311abe",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1s1Lgz4EKy": {
+    "title": "亚服高分第一视角锤妹团战解析",
+    "input_fingerprint": "27ea88413164261840cc8c3f1698101bad09d539e2d8826a1fc768351fdcd6cf",
+    "game": "守望先锋",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history, description, tag, title。"
+  },
+  "BV1s841197oc": {
+    "title": "游射玩多了，都不习惯呆射的伤害了",
+    "input_fingerprint": "62d911a66f00238f032693ecc5f15f05e4cd794f98113e51d38da21f5219df8b",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1s94y1W7uU": {
+    "title": "天赋型选手玩什么游戏都是名列前茅的",
+    "input_fingerprint": "47ce1a65bc3adf72544d55d1e3f8738d088bf93a0314f36983fb0447a27d4424",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history。"
+  },
+  "BV1sNDfYGEUm": {
+    "title": "游戏发布十四天，销售额是多少",
+    "input_fingerprint": "0d75750d1cf19ff60e194248d16998c868a89d7963bbe8a5393b10888e79d720",
+    "game": "及时抵达",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：tag。"
+  },
+  "BV1sa4y167qE": {
+    "title": "【历届TGA】2013-2023TGA年度最佳游戏！获奖歌曲响起来！",
+    "input_fingerprint": "3d1a486cfa8c1e3788a43f208ca59fa675136aa520b5743fa8f4892c6f2fef0b",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "2013至2023各届TGA年度游戏混剪，不能按偏爱的一款游戏归类。"
+  },
+  "BV1si4y1S7N2": {
+    "title": "RTX3080笔记本玩幽灵线东京",
+    "input_fingerprint": "532967e47755edcb21c219c1eb43246f9dedc0f4c8606baeb9e580faeb8800e9",
+    "game": "幽灵线东京",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：tag, title。"
+  },
+  "BV1sktCzDEU7": {
+    "title": "传奇手游搬砖讲解，新手小白搬砖起号教程，官方回收版本。",
+    "input_fingerprint": "e43bfa1fb683fea4ce7cc6420ca34338b2a535aa2a5bb7f9b466ccdded0f1260",
+    "game": "传奇",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：tag, title。"
+  },
+  "BV1srzzYdEXT": {
+    "title": "崩铁代肝代练，崩坏星穹铁道代肝价格表，接音律狩猎忍法帖/主线/托管/宝箱/同行/钟表小子雕像/不可知域，全程直播，官服/b服/国际服，原神代肝绝区零代肝也接",
+    "input_fingerprint": "c480df6f76bd9738b4c94072480d0d0bc71b62fd79cbcfcaa7ffaff19a4290bd",
+    "game": "崩坏星穹铁道",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history, tag, title。"
+  },
+  "BV1ss5jz3EcX": {
+    "title": "纱雕小代码——吃柠檬",
+    "input_fingerprint": "2f190447ce7500a4621288d915046258c93d1dfc747e304142005295ae9489d3",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "DIY小代码制作，非塞尔达游戏内容。"
+  },
+  "BV1svHZeDEXz": {
+    "title": "5.0原神纳塔代肝最详细价目表，接官B国际服代肝，全程直播，需要详谈，同行打广告点赞即可，绝区零，鸣潮，崩铁都可以",
+    "input_fingerprint": "da5fe00d59c6264797853574f49c6588ab28b4b6f2d4180b7fc7c09c83cb01cc",
+    "game": "原神",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_strict_history, description, tag, title。"
+  },
+  "BV1sy411e7JL": {
+    "title": "如何减少压枪抖动？只需要这两个指令！",
+    "input_fingerprint": "a9a1592c05af90aa50fc22301e16978aecf8b5eda371c277bc5b98654eeb6b27",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1t8m9BEEzm": {
+    "title": "弯腰躲剑气：再等冬天在等你〖阿漂〗这次卡池，你还会让我再等吗？〖优雅谢幕一定看完〖电影级战斗一镜到底〗〖4k/无ui〗〖弗洛洛vs利维亚坦〗",
+    "input_fingerprint": "d9e3c097e1a715d25ef1cd93520995235e6a18918a8c4e8687891f44b086eabc",
+    "game": "鸣潮",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1tC4y1N7fW": {
+    "title": "专业调号找号挖土日常活动滴ba0670微",
+    "input_fingerprint": "49dffd7fa9cbd8327b6404e4f89f9c957620eb10d84088950d8a5b32424c398c",
+    "game": "阴阳师",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, description。"
+  },
+  "BV1tENUeXEQZ": {
+    "title": "【全网最全】净罪作战Phase1各流派攻略战报",
+    "input_fingerprint": "1eae259bf6d934bab1ea58a65539cf54cfeaf61fc3c50268c08daefa42a7df7c",
+    "game": "明日方舟",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1tEYveWE46": {
+    "title": "明天发售了，steam商店没过审怎么办？",
+    "input_fingerprint": "948d9322b00b4ff3bd61b6c4bf103a632410be2855f5d2bd94a034ff9a22e8a8",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "Steam商店审核与发售流程教程。"
+  },
+  "BV1tHyBzmEa6": {
+    "title": "安卓苹果通用LUT滤镜包",
+    "input_fingerprint": "1ef2abf0d2882602df838b9d6df05aa3b286d3feac411dbdf60c58b3f3d8bad5",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "摄影调色LUT滤镜包教程，无游戏主体。"
+  },
+  "BV1tKPeerEqk": {
+    "title": "震惊世界的1v5残局TOP10",
+    "input_fingerprint": "8bd1f7eb90d6cbf3fafceb30c491aaf4a6e83e4639ef9d1615e58df20b9a619f",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1tZtM6CEMG": {
+    "title": "我制作的怪物猎人宝可梦游戏 基础玩法探险展示",
+    "input_fingerprint": "e32e3a7e9e118b167ddf19d7ae73564351d920222d7cb0fece5a1ed8a78c4809",
+    "game": "怪物猎人",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history, tag, title。"
+  },
+  "BV1tm42177wG": {
+    "title": "表情包后续",
+    "input_fingerprint": "302b457076d0c4c11c061ad911a70bf45f976c8c1fabde6d65ae199a07517456",
+    "game": "崩坏星穹铁道",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag。"
+  },
+  "BV1tm4y1L79E": {
+    "title": "【生死决斗】纳努克军团VS亚利姆军团（旧剧情）",
+    "input_fingerprint": "978ccd1fc9cb3b3e69ebf548e865bda2ba232145820cff69e5830fcf7bce2d86",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "跨星铁纳努克与泰拉瑞亚亚利姆军团的对决二创。"
+  },
+  "BV1tnh9z4Ex4": {
+    "title": "我的世界：挑战王者荣耀大乔，居然辅助变成了战士！",
+    "input_fingerprint": "b5cc43da0c49de04d2ef0636b26a2c01c806d088baea17f0f5487efa58085ac0",
+    "game": "我的世界",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history, tag, title。"
+  },
+  "BV1tpCUYeEA4": {
+    "title": "吓我一跳，还以为5.2不复刻莱欧了呢",
+    "input_fingerprint": "817e46729e526dfcb1eb6e64671856f1c07babc473a76fd9d758043c9588b70c",
+    "game": "原神",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_strict_history。"
+  },
+  "BV1u2421F7CY": {
+    "title": "[EA申诉]快快快！EA近期大赦天下，部分死刑号自动解封！",
+    "input_fingerprint": "0d68193417100323d5812e97090f9e1ffd3349a8455848670cde0fcb19874e95",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "EA账号解封与申诉，描述明确影响多款EA游戏，归账号工具内容。"
+  },
+  "BV1uC4y1q7og": {
+    "title": "第二天任务",
+    "input_fingerprint": "f8df19971d76050b884702c6e379959979a841cdf01d044cbd3ac10a58fd7fae",
+    "game": "原神",
+    "confidence": "high",
+    "reason": "封面明确原神七圣召唤对局界面，不依赖频道先验。"
+  },
+  "BV1uDY8ziEJ3": {
+    "title": "Pibby：黑暗尽头  曲目：腐败器械",
+    "input_fingerprint": "c488f5dadd42469dfd38d5a628abc06493e5492c43f17a5deffbf5f87acf0698",
+    "game": "Friday Night Funkin",
+    "confidence": "medium",
+    "reason": "标题Pibby曲目、标签Friday Night Funkin，MC大战僵尸为跨界角色与世界观素材。"
+  },
+  "BV1uDyfBbEwP": {
+    "title": "【这不是TNT】真的能抽到点券返利？？？",
+    "input_fingerprint": "56cac20f656285776d06e07bf4e5de3a980d92de0b42c87ab6d11f1ff1531123",
+    "game": "这不是TNT",
+    "confidence": "high",
+    "reason": "标题这不是TNT与标签TNT弹道轨迹明确。"
+  },
+  "BV1uE411v7Gi": {
+    "title": "阿里衮卡牌【幽咽泉流】剧情|后宫秘史|后宫宛如传|爱江山更爱美人|我在大清玩暖暖|陈婉君|阿里衮",
+    "input_fingerprint": "36752dcbd3582c2a705aeba394d69b2f25c4c9cf80b127ccacd89f30b60f9ee4",
+    "game": "爱江山更爱美人",
+    "confidence": "high",
+    "reason": "作者描述明确同作多名，统一别名。"
+  },
+  "BV1uFr3B7Enm": {
+    "title": "电影级战斗：阿漂不会飞我会，帮他揍海维夏出气坚定他抽我的信念不要被粉毛蛊惑！〖01:30三人合轴超帅〗6k无ui〗〖卡提希娅vs海维夏〗",
+    "input_fingerprint": "51c6a81317c2d4d95e0ea752053ed5791ff15c4607f9531a21f0d8aa3e3c555d",
+    "game": "鸣潮",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1uP41147NQ": {
+    "title": "【生死决斗】镜流VS维吉尔",
+    "input_fingerprint": "10a1a10af32505e1488aecbbe0e75c44201a9ed053cc71e83c5c514ff67e07d1",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "镜流与维吉尔跨游戏对决，星铁与鬼泣并列。"
+  },
+  "BV1uQ4y1c7tB": {
+    "title": "屏障生存！在屏障内竟然有大量宝可梦神兽！！！",
+    "input_fingerprint": "69a0af0b707e78d7edb3d82b1326c18373196c5fb6c62efb47065ac2ddc8b67b",
+    "game": "我的世界",
+    "confidence": "medium",
+    "reason": "MC屏障生存系列和沙盒标签，宝可梦为模组题材。"
+  },
+  "BV1uRM3z9E9o": {
+    "title": "“go学长骗人，如果真的可以库存买命，那我愿意用所有的库存换王清羽活过来”",
+    "input_fingerprint": "dd47f4b8bc494283f69309bd7cf911fe7086ad1d220720d3b9b65b677cc4378f",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1ubQABQEki": {
+    "title": "炫压抑这一块",
+    "input_fingerprint": "a8dc176b8ad2bf9d4ee89609e9ac8a2e6a080aa3e7af81074890ead4bda56e6f",
+    "game": "鸣潮",
+    "confidence": "medium",
+    "reason": "本视频唯一具体游戏活动为鸣潮，不按星铁账号名覆盖。"
+  },
+  "BV1ut61YXEkP": {
+    "title": "迷迷看起来有点…🥵",
+    "input_fingerprint": "dc8c6ad61b7f835c8cd21e7100f8ca25cfc9cbaccb80202f63572d9e71d4e0df",
+    "game": "崩坏星穹铁道",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1uu4y1e7PW": {
+    "title": "【生死决斗】仙舟联盟+天才俱乐部VS嘉登+至尊灾厄",
+    "input_fingerprint": "42780f318b2e69cb3a88f2874bdef3721ef41e5f0288e3e41bb1b245e90277b3",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "仙舟联盟与泰拉瑞亚嘉登等跨游戏对决。"
+  },
+  "BV1v3shePEfj": {
+    "title": "独立游戏预览______类火线迈阿密",
+    "input_fingerprint": "80423127d4fb48e956a7f1246ac0c0c19bd37cf2b8ceb85136c1c1506191af89",
+    "game": "Sick Samurai",
+    "confidence": "high",
+    "reason": "封面主菜单清楚显示Sick Samurai，直接以作品名归类。"
+  },
+  "BV1v44y1D7ZD": {
+    "title": "3.3复刻必抽角色-雷电将军全方位解析",
+    "input_fingerprint": "0157ad409b0eb4421634ebe18a937d075a9bd1eaa6cc314a287d0fe2103d93e3",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1v5411i7or": {
+    "title": "【muban_awa】新作上线，快来看看！",
+    "input_fingerprint": "d93bee647e1a2b1ba4f791c5fecd8014fd04aba698549be430a3e65cef0a88d5",
+    "game": "非游戏内容",
+    "confidence": "medium",
+    "reason": "原创娱乐新作公告，无具体游戏证据。"
+  },
+  "BV1v5gDzGE9B": {
+    "title": "火柴人火影（第二期）！",
+    "input_fingerprint": "bdc8217cd67a7559424743bc077f172243256bf48612d9d441e40d43fa97b8a4",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "火柴人火影动画，非泰拉瑞亚。"
+  },
+  "BV1v64y197gr": {
+    "title": "亡灵爬墙能力史诗级加强",
+    "input_fingerprint": "f9f06005a3a132d60f9812a0289b79bc8e8de999729ddc7ec8c4a4795f0214f3",
+    "game": "APEX",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1v7uG6QECa": {
+    "title": "全网最欧的一集最后竟然出了三个车币！！！",
+    "input_fingerprint": "f56415c71e456170671417010f5f7b688a992c53a13da7476ec12c07e3d8bfe5",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1vF411r7EG": {
+    "title": "【生死决斗】我TM吃吃吃  奥博洛斯VS神明吞噬者",
+    "input_fingerprint": "927da4bf16cd8876529543ce7ad39f1cedfc9c43b83b40f893bf361b9a7cb2dd",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "星铁奥博洛斯与泰拉瑞亚神明吞噬者跨游戏对决。"
+  },
+  "BV1vK411m7Zw": {
+    "title": "小草神必备自动厕所",
+    "input_fingerprint": "58b626829453284b5bdfd790fb799dca0473b6473b7bf2b8a2fa5b74904ba2ff",
+    "game": "原神",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1vLLbzfEf4": {
+    "title": "科雷点如何领取？如何使用？",
+    "input_fingerprint": "6f99f01f89115a2a4cb5c56a4fa33324a8f8130e4478b68a4925e8f56b92455b",
+    "game": "饥荒",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1vP411375w": {
+    "title": "阴人不成反被搞，没想到吧小老妹儿，最后一波卡完留下后遗症是我没想到的",
+    "input_fingerprint": "8e53eaeeea6c04ea167d64e1b0910078104f1caa2c9a969ce454c08b5cb07de5",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1vaZtB7EZ9": {
+    "title": "1级单杀猫咪的火舞？？",
+    "input_fingerprint": "bff8bf9b54af3958c694186fe8b86c62e4f944cad09e1fc2fe877990a5e37859",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1vy411q7uE": {
+    "title": "这些cv居然在绝区零和原神里都出现过",
+    "input_fingerprint": "cb85e0d0b659a387e713f5073656aa70621af3e2c5692836b11a4c7094a4e1c1",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "比较绝区零和原神两作声优。"
+  },
+  "BV1vzfBBjEHk": {
+    "title": "这才是去网吧前该看的视频，donk近期天梯集锦",
+    "input_fingerprint": "fa4fc5e39ed1a49832598f7994fea8c58c98eec654f64e58468059efdccb9a6a",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1w1nrzxEaB": {
+    "title": "鸣潮2.6桑古伊斯狩原/原神6.0挪德卡莱最新代肝价格表，全程直播，托管探索任务活动养成，需要的主页联系",
+    "input_fingerprint": "9181d9b28bf67c4762665083e0ab8a86e4c9399dd52e7372fefcb1f585bdb809",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "鸣潮和原神两个版本的并列代肝价格表，没有唯一主体。"
+  },
+  "BV1wLdAYdEg8": {
+    "title": "「独立游戏」童年小区的尽头，通向了… 池？",
+    "input_fingerprint": "59657e8c7b240c45a6789792e77dd097d1e78f45c0544bd44cdad53268db35f9",
+    "game": "千禧梦",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1wRKpziEgc": {
+    "title": "二锅头首次撞车主播故氏的同时，还遇到了在榜巅峰第一第二？",
+    "input_fingerprint": "f772388d408e78c6957522c36817bd2be06918f767ac33df1b662a9dac214a96",
+    "game": "王者荣耀",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1wS4y117jP": {
+    "title": "他把油桶打爆了是我万万没想到的~",
+    "input_fingerprint": "9d12fa4711d3c22c9aaa97ea574390562ac862941fb715a4f75dbf1da77b919c",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1wV41187s6": {
+    "title": "对 抗 路 到 底 T M 的 有 多 燃？",
+    "input_fingerprint": "0eb0836e4606633b0162a55dfd55b94516853b8420e67379d678da15dcf15d1d",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history。"
+  },
+  "BV1wW4y1z7do": {
+    "title": "两人来抓我？不急，我都杀了（晋级世界赛八强）",
+    "input_fingerprint": "cd563296cd420b49e1f2409b7567c0e18995077528491e5352ebbff5ec553059",
+    "game": "英雄联盟",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1wWEjz2EhJ": {
+    "title": "“太荒谬了，ZywOo要尝试这个1v4残局吗？为什么不呢”",
+    "input_fingerprint": "2b6cc86050d85fa2e948a2bf61399fc504ac31b8007d5600e244e9c0d6e376dc",
+    "game": "CS2",
+    "confidence": "medium",
+    "reason": "同时带CS2/CSGO标签；结合本视频发布日期与CS2标签区分版本，CSGO准星代码不视为旧版专属证据。"
+  },
+  "BV1we411e7gF": {
+    "title": "灰太狼原来这么强！",
+    "input_fingerprint": "02a03c95a83cf9caef8538b433fe167e8993a54175c86b30c747d255199d9a2c",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "封面为带腾讯视频锁屏标识的喜羊羊动画片段，不能由RPG标签推定游戏。"
+  },
+  "BV1wuwzzqE1n": {
+    "title": "哈哈哈哈",
+    "input_fingerprint": "58047a009761bac5aebbff394e15b9e57f3580a24c805eba11e36f435e785cd3",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1xE411B7wM": {
+    "title": "阿里衮卡牌【姻缘一线牵】剧情|后宫秘史|后宫宛如传|爱江山更爱美人|我在大清玩暖暖|陈婉君|阿里衮",
+    "input_fingerprint": "1b91263300b7e34e876361bb55d0025e116b0ed03aa5027beb2904ce20af81a8",
+    "game": "爱江山更爱美人",
+    "confidence": "high",
+    "reason": "作者描述明确多个名字为同一游戏，统一别名。"
+  },
+  "BV1xE4m1d7vw": {
+    "title": "地铁单四教学第一期 趁我还没火关注我 以后就是我老粉了",
+    "input_fingerprint": "4fbb36cae2550abe812df4d883f14cf40914b893273a1973ef8ce201273c2482",
+    "game": "和平精英",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1xH4y1T7do": {
+    "title": "深渊七小组赛预测",
+    "input_fingerprint": "be6cf0c53ab855b59cb9ff4810e128faab8970448f45bcd7793ec76c0ef520a3",
+    "game": "第五人格",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1xL41177Zt": {
+    "title": "【CC—妹克】白色情人节 听说大猛哥最近勇敢了",
+    "input_fingerprint": "feccab28add1b9e2ed7ff8681aa8e99805185f3a7d332ff3f68d3b62ffaba08d",
+    "game": "非游戏内容",
+    "confidence": "medium",
+    "reason": "白色情人节主播互动剪辑，未见第五人格对局线索。"
+  },
+  "BV1xNCGBSEYt": {
+    "title": "女朋友剪的，一百赞交一次粮！",
+    "input_fingerprint": "1eebf3830e42d878aa031b9bb99dc63079bc74d7a11467d735509d2992597be5",
+    "game": "APEX",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1xQZtBeEzU": {
+    "title": "5分钟平推水晶，对面连投降的机会都没有！",
+    "input_fingerprint": "a9a80f09a7cf2a21a3e2a0081f217ccd7846376e9bfd4531c77f0fbcc7de4f61",
+    "game": "王者荣耀",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1xi9bBfESu": {
+    "title": "什么叫做我刷视频刷到自己的视频了",
+    "input_fingerprint": "cf195f2ef787053832ddbecf3c17e283cb4f56b457d19eafc196ff53f4f0332b",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "刷到自己的视频的UP主生活记录。"
+  },
+  "BV1xwTs6eE6T": {
+    "title": "当你不小心进入了黑乌龟...",
+    "input_fingerprint": "5a6ae9d75c7bb3e34d1aef50c4fbe8bd89d8d176ebb9a8908f690fb4b8e2da3d",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV1yH4y1F72u": {
+    "title": "shizuku授权",
+    "input_fingerprint": "3cb96f3bae13f58423e70b7fca82bee41c929ad420775c4d662cbba8a7fbd81a",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "Shizuku授权工具教程，不是具体游戏玩法。"
+  },
+  "BV1yHVP6DENg": {
+    "title": "hs天选之人测试2026.05.26",
+    "input_fingerprint": "e773a5bf0e9061558709752af4fc669ec7e66dd6ab6fe9dde9349cd8ac1f00dc",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV1yM411c7Bx": {
+    "title": "三连加关注就送100个一命胡桃，中国人不骗中国人",
+    "input_fingerprint": "9b01769a8c7d56a37d3101b465bdbb037821b9d7e7e285a022d15d154ca5c166",
+    "game": "原神",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_strict_history。"
+  },
+  "BV1yT41197cC": {
+    "title": "三万杀艾许游戏理解不如米哈游员工一半",
+    "input_fingerprint": "8faabe3458d85978730a95bdb31c29faba68ab98f165c588891d3c1931c11975",
+    "game": "APEX",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_strict_history, tag。"
+  },
+  "BV1yT4y1k7wt": {
+    "title": "为什么有些人玩什么英雄都能拿到小国标？理解这3大核心你也行！",
+    "input_fingerprint": "43e2f1a18f655c7b080fff848e7ca8e470c50ab5b50354715ab88f044a83f9cb",
+    "game": "王者荣耀",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_strict_history。"
+  },
+  "BV1ybR7BZEs9": {
+    "title": "炉石九千羽上传说练牌2026.05.02",
+    "input_fingerprint": "3d093e92ee90bb20a791d7f430bd71e48af50bacdff6fb45fcb15d2b48b08ac4",
+    "game": "炉石传说",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV1ydVV6JE2Q": {
+    "title": "当你不小心进入了黑乌龟...",
+    "input_fingerprint": "ab07885a674428124979190cc9ec64267576383826c1669f74f4b66c33350fab",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name。"
+  },
+  "BV1yf421q7qZ": {
+    "title": "[8月最新]EA客服不再对封禁相关事件进行上诉，申诉通道唯邮件可行！",
+    "input_fingerprint": "3ef3f759bbf9377d98e35cfbc49988b202c8a31296a03c547a2b1bd971284a31",
+    "game": "游戏行业与工具",
+    "confidence": "high",
+    "reason": "EA通用账号申诉流程与客服说明。"
+  },
+  "BV1yk4y117Co": {
+    "title": "【校花の贴身高手】没想到这本小说竟然出手游了？",
+    "input_fingerprint": "c56c3b6a30ec606a76c0c877af07f2e8d151e29a20c0906349895a0b9abe4ae3",
+    "game": "校花的贴身高手",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：tag, title。"
+  },
+  "BV1ythJ6CELb": {
+    "title": "绅游【8月总结和汇报】",
+    "input_fingerprint": "8bde267fcaeaec366028ac7e27f22a1824a52c513f3730866f9eb3e2c7ab6a10",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "八月绅游总结资讯，属于多游戏内容。"
+  },
+  "BV1ywHs6eEtK": {
+    "title": "国家球06_挥之不去的梦魇(1080P)",
+    "input_fingerprint": "fa53eef34a3e77e692d1aa76c2f9f513e2331f2858e88517901cdac35200f7bb",
+    "game": "非游戏内容",
+    "confidence": "high",
+    "reason": "国家球战争短片，没有植物大战僵尸游戏线索。"
+  },
+  "BV1zN411C7wi": {
+    "title": "惊变100天:结坑！成功坚持到第100天！",
+    "input_fingerprint": "76211c5b4487df6faad5129e2cd9c7d5768f15d7df1b3fdaf0d7a9e3216f828d",
+    "game": "我的世界",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_strict_history。"
+  },
+  "BV1zd3neLEeL": {
+    "title": "差分宇宙事件-银河好人（其三）（选项一）",
+    "input_fingerprint": "e78da17ea4211375050c65443cce2e4f60cd27f512bea09ca5d556985ac34688",
+    "game": "崩坏星穹铁道",
+    "confidence": "high",
+    "reason": "差分宇宙银河好人事件与星铁2.3激励明确。"
+  },
+  "BV1zkVH6cE5t": {
+    "title": "为什么高脚鸟不能养？",
+    "input_fingerprint": "8ff6117c7a142bd7e52f1b3565d28d19fbc86684f4ec20d0be04384012783ca6",
+    "game": "饥荒",
+    "confidence": "medium",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name, creator_profile, tag。"
+  },
+  "BV1zu411N7Z5": {
+    "title": "【生死决斗】幻胧VS尼禄",
+    "input_fingerprint": "70e8bba9396fec8fb978f79cfd1d046c7740518ddfd32e40905a6305c5166de2",
+    "game": "多游戏综合",
+    "confidence": "high",
+    "reason": "幻胧对尼禄跨星铁与鬼泣对决。"
+  },
+  "BV1zu4y1y7TA": {
+    "title": "季沧海也叫火狗，那他妹妹季莹莹也叫什么",
+    "input_fingerprint": "7f988dca2e09e5ba89d34d6643ec06b5d3c65058b61fa4284274babb2f77b612",
+    "game": "永劫无间",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：campaign_tag, creator_name, creator_profile, creator_strict_history。"
+  },
+  "BV1zv9uBZEpR": {
+    "title": "冷知识威龙是龙",
+    "input_fingerprint": "2d28e3bc22807f88cf4241961cd1f9efc8f15cfe33776e3ec4258d68f733d337",
+    "game": "三角洲行动",
+    "confidence": "low",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：audience_mentions, creator_name。"
+  },
+  "BV1zy421v7PS": {
+    "title": "《 穿 越 熊 线 3.0 》",
+    "input_fingerprint": "90a3fab4ac638ae3c69e70cefea05e8bb50ff4cd6d15f55d7bb05ea9df7faddf",
+    "game": "我的世界",
+    "confidence": "high",
+    "reason": "综合本视频与同作者严格识别历史选择主要游戏；支持来源：creator_name, creator_profile, creator_strict_history, tag。"
+  }
+}

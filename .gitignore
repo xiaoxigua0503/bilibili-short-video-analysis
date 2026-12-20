@@ -1,0 +1,36 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment and credentials
+.env
+.env.local
+cookies.json
+storage_state.json
+
+# Data
+data/raw/*
+data/processed/*
+data/exports/*
+logs/*
+
+# Frontend
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+# Browser sessions and private local artifacts
+.auth/
+*.har
+*.trace.zip
+*.log
+.coverage
+htmlcov/
+*.tsbuildinfo
+
+.env.*
+!.env.example
